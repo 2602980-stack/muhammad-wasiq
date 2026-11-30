@@ -1,0 +1,2823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Wasiq (@muhammad.wasiq) • WasiqSound Creative Stream</title>
+  <meta name="description" content="Creative SoundCloud Waveform + Instagram Stories + Spatial Desk portfolio of Muhammad Wasiq from Islamabad, Pakistan." />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Plus Jakarta Sans', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#060913',
+            obsidianCard: '#0d1324',
+            auroraTeal: '#14b8a6',
+            auroraIndigo: '#6366f1',
+            auroraViolet: '#8b5cf6',
+          },
+          animation: {
+            'spin-slow': 'spin 9s linear infinite',
+            'float-up': 'floatUp 1.8s ease-out forwards',
+            'aurora-shift': 'auroraShift 14s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            floatUp: {
+              '0%': { transform: 'translateY(0) scale(0.7)', opacity: '1' },
+              '60%': { opacity: '1' },
+              '100%': { transform: 'translateY(-180px) scale(1.4)', opacity: '0' },
+            },
+            auroraShift: {
+              '0%': { transform: 'translate(0px, 0px) scale(1)' },
+              '50%': { transform: 'translate(25px, -18px) scale(1.08)' },
+              '100%': { transform: 'translate(-20px, 15px) scale(0.96)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Hide scrollbars cleanly while keeping scrollability */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Aurora Emerald-Cyan-Indigo Story Ring (Distinct from Instagram) */
+    .ig-story-ring {
+      background: linear-gradient(135deg, #2dd4bf 0%, #38bdf8 35%, #818cf8 70%, #c084fc 100%);
+    }
+
+    .ig-story-ring-seen {
+      background: linear-gradient(135deg, #334155, #475569);
+    }
+
+    /* Double-Tap Heart Burst Animation */
+    @keyframes heartBurst {
+      0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+      }
+      18% {
+        transform: translate(-50%, -50%) scale(1.3);
+        opacity: 0.96;
+      }
+      42% {
+        transform: translate(-50%, -50%) scale(0.95);
+        opacity: 0.96;
+      }
+      72% {
+        transform: translate(-50%, -50%) scale(1.06);
+        opacity: 0.92;
+      }
+      100% {
+        transform: translate(-50%, -50%) scale(1.45);
+        opacity: 0;
+      }
+    }
+
+    .animate-heart-burst {
+      animation: heartBurst 0.85s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+
+    /* Audio Visualizer Bars */
+    @keyframes eq1 { 0%, 100% { height: 22%; } 50% { height: 95%; } }
+    @keyframes eq2 { 0%, 100% { height: 78%; } 50% { height: 28%; } }
+    @keyframes eq3 { 0%, 100% { height: 38%; } 50% { height: 100%; } }
+    @keyframes eq4 { 0%, 100% { height: 88%; } 50% { height: 24%; } }
+    @keyframes eq5 { 0%, 100% { height: 45%; } 50% { height: 85%; } }
+
+    .eq-active .eq-bar-1 { animation: eq1 0.68s ease-in-out infinite; }
+    .eq-active .eq-bar-2 { animation: eq2 0.54s ease-in-out infinite; }
+    .eq-active .eq-bar-3 { animation: eq3 0.78s ease-in-out infinite; }
+    .eq-active .eq-bar-4 { animation: eq4 0.62s ease-in-out infinite; }
+    .eq-active .eq-bar-5 { animation: eq5 0.72s ease-in-out infinite; }
+
+    /* Realistic Vinyl Disc Grooves */
+    .vinyl-grooves {
+      background:
+        radial-gradient(circle, transparent 28%, rgba(255,255,255,0.05) 29%, transparent 30%),
+        radial-gradient(circle, transparent 38%, rgba(255,255,255,0.06) 39%, transparent 40%),
+        radial-gradient(circle, transparent 48%, rgba(255,255,255,0.05) 49%, transparent 50%),
+        radial-gradient(circle, transparent 58%, rgba(255,255,255,0.07) 59%, transparent 60%),
+        radial-gradient(circle at center, #18181b 0%, #09090b 100%);
+    }
+
+    /* Glassmorphism utility */
+    .glass-panel {
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    /* iOS Dynamic Island Morph Transition */
+    #dynamic-island-pill {
+      transition: all 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Samsung One UI Squircle Card Feel */
+    .oneui-card {
+      border-radius: 28px;
+    }
+
+    /* SoundCloud Orange-Amber-Coral Waveform Accent */
+    .sc-gradient {
+      background: linear-gradient(135deg, #ff5500 0%, #ff8800 50%, #ec4899 100%);
+    }
+
+    /* Spatial Desk Draggable Card */
+    .spatial-card {
+      touch-action: none;
+      user-select: none;
+      transition: box-shadow 0.2s ease, transform 0.15s ease;
+    }
+    .spatial-card:active {
+      cursor: grabbing;
+      z-index: 40;
+      transform: scale(1.04) rotate(0deg) !important;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 font-sans antialiased selection:bg-orange-500 selection:text-white transition-colors duration-300 relative overflow-x-hidden">
+
+  <!-- Ambient Aurora Mesh Background Orbs (Crisp Daylight Pastel + Aurora Depth) -->
+  <div id="ambient-aurora-layer" class="fixed inset-0 pointer-events-none overflow-hidden z-0 transition-opacity duration-500">
+    <div class="animate-aurora-shift absolute -top-28 -left-24 w-96 h-96 rounded-full bg-orange-400/15 dark:bg-teal-500/15 blur-3xl"></div>
+    <div class="animate-aurora-shift absolute top-1/3 -right-28 w-[28rem] h-[28rem] rounded-full bg-sky-400/15 dark:bg-indigo-500/15 blur-3xl" style="animation-delay: -4s;"></div>
+    <div class="animate-aurora-shift absolute -bottom-24 left-1/4 w-96 h-96 rounded-full bg-teal-400/15 dark:bg-violet-500/15 blur-3xl" style="animation-delay: -8s;"></div>
+  </div>
+
+  <!-- =========================================================
+       iOS DYNAMIC ISLAND LIVE STATUS PILL (High-Contrast White Glass)
+  ========================================================== -->
+  <div class="fixed top-3 left-1/2 -translate-x-1/2 z-[110] flex flex-col items-center w-full px-3 pointer-events-none">
+    <div id="dynamic-island-pill"
+         onclick="toggleDynamicIsland()"
+         class="pointer-events-auto cursor-pointer bg-white/95 dark:bg-zinc-950/95 text-slate-900 dark:text-white glass-panel border border-slate-200 dark:border-orange-500/30 shadow-[0_12px_36px_rgba(15,23,42,0.12)] rounded-[28px] px-4 py-2 w-[274px] sm:w-[320px] hover:border-orange-400/80 select-none overflow-hidden">
+      <!-- Compact Dynamic Island View -->
+      <div id="di-compact" class="flex items-center justify-between gap-2.5 text-xs">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="di-live-dot" class="w-2 h-2 rounded-full bg-orange-500 animate-pulse shrink-0"></span>
+          <span id="di-status-text" class="font-bold truncate text-[11px] tracking-tight text-slate-900 dark:text-white">WasiqSound • <span id="di-clock">6:01 PM</span> • ISB</span>
+        </div>
+        <div id="di-mini-bars" class="flex items-end gap-0.5 h-3.5 shrink-0">
+          <span class="eq-bar-1 w-0.5 bg-orange-500 rounded-full h-1.5"></span>
+          <span class="eq-bar-2 w-0.5 bg-amber-500 rounded-full h-2.5"></span>
+          <span class="eq-bar-3 w-0.5 bg-pink-500 rounded-full h-2"></span>
+          <span class="eq-bar-4 w-0.5 bg-teal-500 rounded-full h-3"></span>
+        </div>
+      </div>
+
+      <!-- Expanded Dynamic Island View -->
+      <div id="di-expanded" class="hidden pt-3 pb-1 space-y-3" onclick="event.stopPropagation()">
+        <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-2.5">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-2xl sc-gradient flex items-center justify-center font-display font-extrabold text-xs text-white shadow">
+              MW
+            </div>
+            <div>
+              <p class="text-xs font-bold leading-tight text-slate-900 dark:text-white">Muhammad Wasiq • Sound & Stories</p>
+              <p class="text-[10px] font-semibold text-orange-600 dark:text-orange-300" id="di-activity-sub">Islamabad, PK • Reading & Lo-Fi Stream</p>
+            </div>
+          </div>
+          <button onclick="toggleDynamicIsland()" aria-label="Collapse Island" class="p-1.5 rounded-full bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20 transition">
+            <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2 text-[11px]">
+          <button onclick="toggleMusicPlay()" class="flex flex-col items-center justify-center gap-1 p-2 rounded-2xl bg-slate-100/90 dark:bg-white/10 hover:bg-orange-500/15 border border-slate-200/80 dark:border-white/10 transition">
+            <i data-lucide="disc" class="w-4 h-4 text-orange-500"></i>
+            <span id="di-music-btn-label" class="font-semibold">Play Stream</span>
+          </button>
+          <button onclick="openStoryViewer(0); toggleDynamicIsland();" class="flex flex-col items-center justify-center gap-1 p-2 rounded-2xl bg-slate-100/90 dark:bg-white/10 hover:bg-pink-500/15 border border-slate-200/80 dark:border-white/10 transition">
+            <i data-lucide="play-circle" class="w-4 h-4 text-pink-500"></i>
+            <span class="font-semibold">IG Stories</span>
+          </button>
+          <button onclick="openControlCenter(); toggleDynamicIsland();" class="flex flex-col items-center justify-center gap-1 p-2 rounded-2xl bg-slate-100/90 dark:bg-white/10 hover:bg-teal-500/15 border border-slate-200/80 dark:border-white/10 transition">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-teal-600"></i>
+            <span class="font-semibold">Controls</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-container" class="fixed top-16 left-1/2 -translate-x-1/2 z-[120] pointer-events-none flex flex-col gap-2 w-11/12 max-w-sm"></div>
+
+  <!-- Main App Shell: Desktop Sidebar + Centered Aurora Feed Container -->
+  <div class="relative z-10 min-h-screen flex flex-col md:flex-row max-w-6xl mx-auto pt-12 md:pt-8">
+
+    <!-- Desktop Left Quick-Navigation Rail (Samsung One UI + iOS Glass Style) -->
+    <aside class="hidden md:flex md:w-64 lg:w-72 flex-col justify-between border-r border-slate-200/80 dark:border-slate-800/80 p-6 sticky top-8 h-[calc(100vh-2rem)]">
+      <div>
+        <!-- Brand Logo -->
+        <div class="flex items-center gap-3 mb-8 px-2 cursor-pointer group" onclick="switchTab('posts')">
+          <div class="w-11 h-11 rounded-2xl sc-gradient p-[2px] shadow-lg group-hover:scale-105 transition">
+            <div class="w-full h-full rounded-[14px] bg-white dark:bg-obsidian flex items-center justify-center font-display font-extrabold text-lg text-orange-500">
+              MW
+            </div>
+          </div>
+          <div>
+            <span class="text-lg font-display font-extrabold tracking-tight block leading-none">WasiqSound</span>
+            <span class="text-[11px] text-slate-500 dark:text-slate-400">Stream • Stories • ISB</span>
+          </div>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="space-y-1.5">
+          <button onclick="switchTab('posts')" id="desk-nav-posts" class="desk-nav-btn w-full flex items-center gap-3.5 px-4 py-3 rounded-2xl font-semibold text-sm bg-orange-500/15 text-orange-600 dark:text-orange-300 border border-orange-500/20 transition">
+            <i data-lucide="audio-waveform" class="w-5 h-5"></i>
+            <span>Stream & Stories</span>
+          </button>
+          <button onclick="switchTab('music')" id="desk-nav-music" class="desk-nav-btn w-full flex items-center gap-3.5 px-4 py-3 rounded-2xl font-medium text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200/60 dark:hover:bg-slate-900/60 transition">
+            <i data-lucide="disc" class="w-5 h-5"></i>
+            <span>SoundCloud Deck</span>
+            <span id="sidebar-live-badge" class="hidden ml-auto flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-orange-500/15 text-orange-400">
+              <span class="w-1.5 h-1.5 rounded-full bg-orange-400 animate-ping"></span> Live
+            </span>
+          </button>
+          <button onclick="switchTab('books')" id="desk-nav-books" class="desk-nav-btn w-full flex items-center gap-3.5 px-4 py-3 rounded-2xl font-medium text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200/60 dark:hover:bg-slate-900/60 transition">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <span>Bookshelf</span>
+            <span class="ml-auto text-[11px] px-2 py-0.5 rounded-full bg-teal-500/15 text-teal-500 font-semibold">24</span>
+          </button>
+          <button onclick="switchTab('saved')" id="desk-nav-saved" class="desk-nav-btn w-full flex items-center gap-3.5 px-4 py-3 rounded-2xl font-medium text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200/60 dark:hover:bg-slate-900/60 transition">
+            <i data-lucide="layers" class="w-5 h-5"></i>
+            <span>Spatial Desk</span>
+          </button>
+          <button onclick="openDMModal()" class="w-full flex items-center gap-3.5 px-4 py-3 rounded-2xl font-medium text-sm text-slate-600 dark:text-slate-400 hover:bg-slate-200/60 dark:hover:bg-slate-900/60 transition">
+            <i data-lucide="send" class="w-5 h-5"></i>
+            <span>Messages</span>
+            <span id="dm-unread-badge" class="ml-auto text-[11px] font-bold px-2 py-0.5 rounded-full bg-orange-500 text-white">1</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- Bottom Desktop Mini Player & iOS Control Center Button -->
+      <div class="space-y-3">
+        <!-- Mini Audio Widget -->
+        <div onclick="switchTab('music')" class="cursor-pointer p-3.5 rounded-3xl bg-white/80 dark:bg-obsidianCard/90 glass-panel border border-slate-200 dark:border-slate-800/90 flex items-center gap-3 hover:border-teal-500/50 transition group shadow-sm">
+          <div id="desk-mini-vinyl" class="w-10 h-10 rounded-full vinyl-grooves flex items-center justify-center shrink-0 border border-slate-700 shadow-inner">
+            <div class="w-3.5 h-3.5 rounded-full bg-gradient-to-tr from-teal-400 to-indigo-500"></div>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-xs font-semibold truncate group-hover:text-teal-400 transition" id="desk-mini-title">Gymnopédie No. 1 (ISB Rain)</p>
+            <p class="text-[11px] text-slate-500 truncate" id="desk-mini-status">Tap to stream lo-fi</p>
+          </div>
+          <button onclick="event.stopPropagation(); toggleMusicPlay();" aria-label="Play or pause music" class="p-2 rounded-full bg-slate-200 dark:bg-slate-800 hover:bg-teal-500 hover:text-white transition">
+            <i id="desk-mini-icon" data-lucide="play" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <!-- iOS Control Center / Quick Panel Trigger -->
+        <button onclick="openControlCenter()" class="w-full flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-medium text-slate-700 dark:text-slate-300 bg-white/70 dark:bg-obsidianCard/80 hover:border-teal-500/40 transition border border-slate-200 dark:border-slate-800/80 shadow-sm">
+          <span class="flex items-center gap-2.5">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-teal-500"></i>
+            <span>Control Center</span>
+          </span>
+          <span class="text-[11px] font-semibold px-2 py-0.5 rounded-lg bg-teal-500/15 text-teal-600 dark:text-teal-300">Quick Panel</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Centered Profile & Feed Container -->
+    <main class="flex-1 w-full max-w-2xl mx-auto pb-28 md:pb-14">
+
+      <!-- Mobile Top Sticky Header -->
+      <header class="sticky top-11 z-30 md:hidden bg-white/80 dark:bg-obsidian/80 glass-panel border-b border-slate-200/80 dark:border-slate-800/80 px-4 py-2.5 flex items-center justify-between rounded-b-3xl mx-2 shadow-sm">
+        <div class="flex items-center gap-1.5">
+          <span class="font-display font-bold text-base tracking-tight">muhammad.wasiq</span>
+          <!-- Aurora Verified Checkmark -->
+          <svg class="w-4 h-4 text-teal-500 fill-current shrink-0" viewBox="0 0 24 24" aria-label="Verified">
+            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/>
+          </svg>
+        </div>
+
+        <div class="flex items-center gap-1.5">
+          <button onclick="openControlCenter()" aria-label="Control Center" class="p-2 rounded-full bg-slate-100 dark:bg-slate-900 hover:bg-teal-500/20 transition">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-teal-500"></i>
+          </button>
+          <button onclick="openDMModal()" aria-label="Direct messages" class="p-2 rounded-full bg-slate-100 dark:bg-slate-900 hover:bg-indigo-500/20 transition relative">
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-teal-400"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- =========================================================
+           1. ONE UI + iOS GLASS PROFILE CARD, NOTES & WIDGET STACK
+      ========================================================== -->
+      <section class="px-3 sm:px-6 pt-4 sm:pt-6 pb-3">
+        <!-- Samsung One UI Reachable Elevated Profile Card -->
+        <div class="oneui-card bg-white/85 dark:bg-obsidianCard/85 glass-panel border border-slate-200/90 dark:border-slate-800/90 p-5 sm:p-6 shadow-xl">
+          <!-- Desktop Top Bar (Handle + Actions) -->
+          <div class="hidden md:flex items-center justify-between mb-6">
+            <div class="flex items-center gap-2">
+              <h1 class="text-xl font-display font-bold tracking-tight">muhammad.wasiq</h1>
+              <svg class="w-5 h-5 text-teal-500 fill-current" viewBox="0 0 24 24" title="Verified Creator">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/>
+              </svg>
+              <span class="ml-2 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-teal-500/15 text-teal-600 dark:text-teal-300 border border-teal-500/25">
+                ● Active in ISB
+              </span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button id="follow-btn-desktop" onclick="toggleFollow()" class="px-5 py-2 rounded-2xl text-sm font-semibold bg-gradient-to-r from-teal-500 to-indigo-500 hover:opacity-95 text-white transition shadow-md">
+                Follow
+              </button>
+              <button onclick="openDMModal()" class="px-4 py-2 rounded-2xl text-sm font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+                Message
+              </button>
+              <button onclick="shareProfile()" aria-label="Share Profile" class="p-2.5 rounded-2xl bg-slate-200/80 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+                <i data-lucide="share-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Avatar with Floating Thought Bubble + Squircle Stats -->
+          <div class="flex items-center gap-5 sm:gap-8">
+            <!-- Avatar + Floating Note -->
+            <div class="relative shrink-0">
+              <!-- Note Bubble -->
+              <button onclick="openNoteModal()" title="Click to leave a note" class="group -top-7 left-1/2 -translate-x-1/2 absolute z-20 w-36 sm:w-44 px-3 py-1.5 rounded-2xl bg-white dark:bg-slate-900 border border-teal-500/30 shadow-lg text-[10px] sm:text-[11px] leading-tight text-left hover:scale-105 transition">
+                <span id="current-note-text" class="line-clamp-2 font-medium text-slate-700 dark:text-slate-200">Reading 'Atomic Habits' over chai in F-7, ISB ☕📖</span>
+                <span class="block text-[9px] text-teal-500 font-semibold mt-0.5 group-hover:underline">+ Tap to update note</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-white dark:bg-slate-900 border border-teal-500/30 absolute -bottom-1.5 left-5"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-white dark:bg-slate-900 border border-teal-500/30 absolute -bottom-2.5 left-4"></span>
+              </button>
+
+              <!-- Aurora Squircle-Circle Avatar -->
+              <div onclick="openStoryViewer(0)" class="cursor-pointer p-[3px] rounded-[34px] ig-story-ring shadow-xl hover:scale-105 transition mt-4">
+                <div class="w-20 h-20 sm:w-28 sm:h-28 rounded-[31px] bg-slate-950 border-[3px] border-white dark:border-obsidianCard flex items-center justify-center relative overflow-hidden">
+                  <svg viewBox="0 0 120 120" class="w-full h-full">
+                    <defs>
+                      <linearGradient id="avatarGrad" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#0f766e"/>
+                        <stop offset="50%" stop-color="#1d4ed8"/>
+                        <stop offset="100%" stop-color="#6d28d9"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="120" height="120" fill="url(#avatarGrad)"/>
+                    <circle cx="60" cy="44" r="20" fill="#99f6e4" opacity="0.92"/>
+                    <path d="M24 114 C24 84, 96 84, 96 114" fill="#f8fafc" opacity="0.94"/>
+                    <text x="60" y="106" text-anchor="middle" fill="#0f172a" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14">MW</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- iOS Widget-Style Stats Pills -->
+            <div class="flex-1 grid grid-cols-3 gap-2 text-center pt-4">
+              <button onclick="switchTab('posts')" class="p-2.5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/70 hover:border-teal-500/40 border border-transparent transition">
+                <span class="block font-display font-extrabold text-base sm:text-xl">6</span>
+                <span class="text-[11px] text-slate-500 dark:text-slate-400">Moments</span>
+              </button>
+              <button onclick="toggleFollow()" class="p-2.5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/70 hover:border-indigo-500/40 border border-transparent transition">
+                <span id="follower-count" class="block font-display font-extrabold text-base sm:text-xl">1,482</span>
+                <span class="text-[11px] text-slate-500 dark:text-slate-400">Followers</span>
+              </button>
+              <button onclick="switchTab('books')" class="p-2.5 rounded-2xl bg-slate-100/80 dark:bg-slate-900/70 hover:border-amber-500/40 border border-transparent transition">
+                <span class="block font-display font-extrabold text-base sm:text-xl">24</span>
+                <span class="text-[11px] text-slate-500 dark:text-slate-400">Books</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bio & Residence Info -->
+          <div class="mt-4 space-y-1.5 text-xs sm:text-sm">
+            <div class="flex items-center gap-2">
+              <h2 class="font-display font-bold text-sm sm:text-base">Muhammad Wasiq</h2>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-teal-500/15 text-teal-600 dark:text-teal-300 font-semibold">Reader • Builder</span>
+            </div>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+              📍 Residence: <span class="font-semibold text-slate-900 dark:text-white">Islamabad, Pakistan (ISB)</span><br />
+              📚 Hobby: <span class="font-semibold text-teal-600 dark:text-teal-400">Reading Books</span> • Ambient Lo-Fi & Interactive Web Design<br />
+              🏔️ Exploring Margalla trails, F-7 bookshops & timeless ideas.
+            </p>
+          </div>
+
+          <!-- iOS Smart Stack Interactive Mini-Widgets (Location/Weather + Currently Reading) -->
+          <div class="mt-4 grid grid-cols-2 gap-2.5">
+            <div onclick="openStoryViewer(0)" class="cursor-pointer p-3 rounded-2xl bg-gradient-to-br from-teal-500/15 to-sky-500/10 border border-teal-500/20 flex items-center justify-between hover:scale-[1.01] transition">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-wider text-teal-600 dark:text-teal-300">Islamabad, PK</p>
+                <p class="font-display font-extrabold text-sm mt-0.5">19°C • Clear</p>
+                <p class="text-[10px] text-slate-500 dark:text-slate-400">Margalla Breeze</p>
+              </div>
+              <span class="text-2xl">🏔️</span>
+            </div>
+
+            <div onclick="switchTab('books')" class="cursor-pointer p-3 rounded-2xl bg-gradient-to-br from-indigo-500/15 to-violet-500/10 border border-indigo-500/20 flex items-center justify-between hover:scale-[1.01] transition">
+              <div class="min-w-0">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-300">Reading Now</p>
+                <p class="font-display font-extrabold text-sm mt-0.5 truncate">Atomic Habits</p>
+                <p class="text-[10px] text-slate-500 dark:text-slate-400">68% Complete</p>
+              </div>
+              <span class="text-2xl">📖</span>
+            </div>
+          </div>
+
+          <!-- Mobile Follow / Message / Share Buttons (One UI Pill Style) -->
+          <div class="grid grid-cols-12 gap-2 mt-4 md:hidden">
+            <button id="follow-btn-mobile" onclick="toggleFollow()" class="col-span-5 py-2.5 rounded-2xl text-xs font-bold bg-gradient-to-r from-teal-500 to-indigo-500 text-white transition shadow">
+              Follow
+            </button>
+            <button onclick="openDMModal()" class="col-span-5 py-2.5 rounded-2xl text-xs font-bold bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+              Message
+            </button>
+            <button onclick="shareProfile()" aria-label="Share Profile" class="col-span-2 py-2.5 rounded-2xl bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
+              <i data-lucide="share-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <!-- Story Highlights Row -->
+          <div id="highlights-container" class="mt-5 flex items-center gap-4 overflow-x-auto no-scrollbar pb-1">
+            <!-- Story highlights rendered via JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           2. iOS SEGMENTED PILL NAVIGATION BAR
+      ========================================================== -->
+      <div class="sticky top-[98px] md:top-8 z-20 px-3 sm:px-6 py-2">
+        <div class="bg-white/85 dark:bg-obsidianCard/85 glass-panel border border-slate-200/90 dark:border-slate-800/90 rounded-2xl p-1.5 grid grid-cols-4 gap-1 shadow-md">
+          <button onclick="switchTab('posts')" id="tab-btn-posts" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-orange-500 to-pink-500 text-white shadow transition">
+            <i data-lucide="audio-waveform" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Stream</span>
+          </button>
+          <button onclick="switchTab('music')" id="tab-btn-music" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white transition relative">
+            <i data-lucide="disc" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">SoundDeck</span>
+            <span id="tab-music-dot" class="hidden w-1.5 h-1.5 rounded-full bg-orange-400"></span>
+          </button>
+          <button onclick="switchTab('books')" id="tab-btn-books" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
+            <i data-lucide="book-open" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Bookshelf</span>
+          </button>
+          <button onclick="switchTab('saved')" id="tab-btn-saved" class="tab-btn flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
+            <i data-lucide="layers" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Spatial Desk</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- =========================================================
+           TAB 1: SOUNDCLOUD + INSTAGRAM STREAM FEED (Waveforms + Visual Reels)
+      ========================================================== -->
+      <section id="panel-posts" class="tab-panel px-3 sm:px-6 pt-2 space-y-4">
+        <!-- SoundCloud Featured Track Card with Interactive Waveform & Timed Comments -->
+        <div class="oneui-card bg-white/90 dark:bg-obsidianCard/90 glass-panel border border-orange-500/25 p-5 shadow-xl space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <button onclick="toggleMusicPlay()" class="w-12 h-12 rounded-full sc-gradient text-white flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition shrink-0" aria-label="Play Featured Track">
+                <i id="sc-hero-play-icon" data-lucide="play" class="w-5 h-5 fill-current ml-0.5"></i>
+              </button>
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-orange-500/15 text-orange-500">SoundCloud Stream</span>
+                  <span class="text-[11px] text-slate-400">Islamabad Session</span>
+                </div>
+                <h3 id="sc-hero-title" class="font-display font-extrabold text-base sm:text-lg truncate mt-0.5">Gymnopédie No. 1 (ISB Rain)</h3>
+              </div>
+            </div>
+            <button onclick="switchTab('music')" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:border-orange-500/40 border border-transparent transition shrink-0">
+              Full Deck →
+            </button>
+          </div>
+
+          <!-- Interactive SoundCloud Scrubbable Waveform Bars + Timed Comment Pins -->
+          <div class="relative pt-2 pb-4">
+            <div id="sc-waveform-bars" onclick="scrubWaveformClick(event)" class="h-16 flex items-end gap-[3px] cursor-pointer select-none px-1" title="Click anywhere on waveform to jump">
+              <!-- 48 interactive waveform bars generated via JS -->
+            </div>
+            <!-- Timed Comment Avatars Pinned Along Waveform -->
+            <div id="sc-timed-pins" class="relative h-6 mt-1">
+              <!-- Pinned listener comments generated via JS -->
+            </div>
+          </div>
+
+          <!-- Active Timed Comment Ticker + Quick Drop Comment Input -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-slate-200/80 dark:border-slate-800/80">
+            <p id="sc-active-timed-comment" class="text-xs text-slate-600 dark:text-slate-300 truncate">
+              💬 <strong class="text-orange-500">@sara_reads</strong> at 0:24: “Pure Margalla rain vibes while reading!”
+            </p>
+            <form onsubmit="addTimedWaveformComment(event)" class="flex items-center gap-1.5 shrink-0">
+              <input id="sc-timed-input" type="text" required placeholder="Drop comment at current beat..." class="px-3 py-1.5 rounded-xl text-xs bg-slate-100 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:outline-none focus:border-orange-500 w-44 sm:w-52" />
+              <button type="submit" class="px-3 py-1.5 rounded-xl text-xs font-bold sc-gradient text-white">Pin</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Instagram Visual Moments Grid -->
+        <div class="flex items-center justify-between px-1 pt-1">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Instagram Visual Moments (Double-Tap Any Card)</h4>
+          <button onclick="openStoryViewer(0)" class="text-xs font-bold text-pink-500 hover:underline">▶ Watch Stories</button>
+        </div>
+
+        <div id="posts-grid" class="grid grid-cols-3 gap-2 sm:gap-3">
+          <!-- 6 curated posts rendered dynamically with SVG art + interactive overlays -->
+        </div>
+      </section>
+
+      <!-- =========================================================
+           TAB 2: BOOKSHELF (Interactive Reading Tracker & Reviews)
+      ========================================================== -->
+      <section id="panel-books" class="tab-panel hidden px-4 sm:px-6 pt-6 space-y-6">
+        <!-- Header & Filter Pills -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="font-display font-bold text-lg flex items-center gap-2">
+              <span>Wasiq's Reading Shelf</span>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-500">2026 Goal: 24/30</span>
+            </h3>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400">Tap any book card to reveal favorite quotes & personal notes.</p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex items-center gap-1.5 bg-slate-200/70 dark:bg-slate-900 p-1 rounded-2xl w-fit">
+            <button onclick="filterBooks('all')" id="book-filter-all" class="book-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 shadow-sm transition">All</button>
+            <button onclick="filterBooks('reading')" id="book-filter-reading" class="book-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white transition">Reading</button>
+            <button onclick="filterBooks('favorite')" id="book-filter-favorite" class="book-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white transition">Favorites</button>
+            <button onclick="filterBooks('completed')" id="book-filter-completed" class="book-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white transition">Completed</button>
+          </div>
+        </div>
+
+        <!-- Books Grid -->
+        <div id="books-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Visitor Book Recommendation Box -->
+        <div class="oneui-card p-5 bg-gradient-to-br from-teal-500/10 via-sky-500/5 to-indigo-500/10 border border-slate-200 dark:border-slate-800">
+          <h4 class="font-display font-bold text-sm flex items-center gap-2">
+            <i data-lucide="sparkles" class="w-4 h-4 text-teal-500"></i>
+            Recommend a Book to Muhammad Wasiq
+          </h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 mb-3">What should I read next during rainy evenings in Islamabad?</p>
+          <form onsubmit="handleBookRecommend(event)" class="flex flex-col sm:flex-row gap-2">
+            <input id="rec-book-input" type="text" required placeholder="e.g., The Alchemist, Deep Work, Pir-e-Kamil..." class="flex-1 px-4 py-2.5 rounded-2xl text-xs bg-white dark:bg-obsidian border border-slate-300 dark:border-slate-700 focus:outline-none focus:border-teal-500" />
+            <button type="submit" class="px-5 py-2.5 rounded-2xl text-xs font-semibold bg-gradient-to-r from-teal-500 to-indigo-500 text-white hover:opacity-95 transition shrink-0">
+              Add to Shelf
+            </button>
+          </form>
+          <div id="visitor-recs-list" class="mt-3 flex flex-wrap gap-2"></div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           TAB 3: MUSIC LOUNGE (High-Contrast White Glass Vinyl Deck)
+      ========================================================== -->
+      <section id="panel-music" class="tab-panel hidden px-4 sm:px-6 pt-4 space-y-6">
+        <!-- Hidden HTML5 Audio Element for Real Streaming & Local MP3s -->
+        <audio id="real-audio-player" preload="auto"></audio>
+
+        <!-- Main Vinyl & Visualizer Card -->
+        <div class="relative overflow-hidden oneui-card bg-white/95 dark:bg-gradient-to-br dark:from-slate-900 dark:via-teal-950/90 dark:to-indigo-950 text-slate-900 dark:text-white p-6 sm:p-8 border border-slate-200 dark:border-white/15 shadow-xl">
+          <!-- Ambient Glow Orbs -->
+          <div class="absolute -top-20 -right-20 w-56 h-56 rounded-full bg-orange-400/15 dark:bg-teal-400/20 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-20 -left-20 w-56 h-56 rounded-full bg-sky-400/15 dark:bg-indigo-500/25 blur-3xl pointer-events-none"></div>
+
+          <div class="relative z-10 flex flex-col sm:flex-row items-center gap-6">
+            <!-- Spinning Vinyl Record -->
+            <div class="relative shrink-0">
+              <div id="music-vinyl-disc" class="w-36 h-36 sm:w-40 sm:h-40 rounded-full vinyl-grooves border-4 border-slate-200 dark:border-slate-800 shadow-xl flex items-center justify-center">
+                <div id="music-vinyl-label" class="w-14 h-14 rounded-full sc-gradient flex items-center justify-center shadow-inner">
+                  <div class="w-3.5 h-3.5 rounded-full bg-white dark:bg-slate-950"></div>
+                </div>
+              </div>
+              <!-- Live Equalizer Pill -->
+              <div id="music-eq" class="absolute -bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-white dark:bg-black/80 border border-slate-200 dark:border-white/15 shadow flex items-end gap-1 h-6">
+                <span class="eq-bar-1 w-1 bg-orange-500 rounded-full h-1.5"></span>
+                <span class="eq-bar-2 w-1 bg-amber-500 rounded-full h-3"></span>
+                <span class="eq-bar-3 w-1 bg-pink-500 rounded-full h-2"></span>
+                <span class="eq-bar-4 w-1 bg-teal-500 rounded-full h-3.5"></span>
+                <span class="eq-bar-5 w-1 bg-indigo-500 rounded-full h-2"></span>
+              </div>
+            </div>
+
+            <!-- Track Info, Real Seek Bar & Controls -->
+            <div class="flex-1 text-center sm:text-left w-full">
+              <div class="flex flex-wrap items-center justify-center sm:justify-between gap-2 mb-2">
+                <div id="audio-source-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-orange-500/15 border border-orange-500/30 text-[11px] font-semibold text-orange-600 dark:text-teal-300">
+                  <i data-lucide="disc" class="w-3 h-3"></i>
+                  <span>WasiqSound Audio • Ready</span>
+                </div>
+
+                <!-- Upload Local MP3 Button -->
+                <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-white/15 hover:bg-slate-200 dark:hover:bg-white/25 border border-slate-200 dark:border-transparent text-[11px] font-semibold text-slate-800 dark:text-white transition">
+                  <i data-lucide="folder-plus" class="w-3.5 h-3.5 text-orange-500"></i>
+                  <span>+ Add Local MP3</span>
+                  <input id="local-mp3-input" type="file" accept="audio/*" multiple onchange="handleLocalAudioUpload(event)" class="hidden" />
+                </label>
+              </div>
+
+              <h3 id="track-title" class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-slate-900 dark:text-white">Gymnopédie No. 1 (ISB Rain)</h3>
+              <p id="track-subtitle" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-0.5">Erik Satie • Piano & Rain Lounge</p>
+
+              <!-- Real Interactive Seek / Scrubbing Progress Bar -->
+              <div class="mt-4 space-y-1.5">
+                <input id="music-seek-bar" type="range" min="0" max="100" value="0" step="0.1"
+                       oninput="seekAudio(this.value)"
+                       aria-label="Seek track position"
+                       class="w-full h-1.5 bg-slate-200 dark:bg-white/20 rounded-lg appearance-none cursor-pointer accent-orange-500" />
+                <div class="flex items-center justify-between text-[11px] font-mono font-semibold text-slate-600 dark:text-slate-300">
+                  <span id="audio-current-time">0:00</span>
+                  <span id="audio-total-duration">3:05</span>
+                </div>
+              </div>
+
+              <!-- Live Frequency Canvas Visualizer -->
+              <canvas id="audio-visualizer-canvas" class="w-full h-9 mt-2 rounded-xl bg-slate-100 dark:bg-black/25 border border-slate-200/70 dark:border-transparent"></canvas>
+
+              <!-- Mood / Synced Quote -->
+              <div class="mt-2.5 p-2.5 rounded-2xl bg-slate-100/90 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-xs italic text-slate-700 dark:text-slate-200" id="track-mood-quote">
+                “Rain tapping against the window in F-6 while turning the pages of a fresh chapter.”
+              </div>
+
+              <!-- Transport Controls -->
+              <div class="mt-4 flex flex-wrap items-center justify-center sm:justify-start gap-3.5">
+                <button onclick="prevTrack()" aria-label="Previous Track" class="p-2.5 rounded-full bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20 text-slate-800 dark:text-white transition">
+                  <i data-lucide="skip-back" class="w-5 h-5"></i>
+                </button>
+                <button onclick="toggleMusicPlay()" id="main-play-btn" aria-label="Play or Pause" class="w-12 h-12 rounded-full sc-gradient text-white hover:scale-105 active:scale-95 transition flex items-center justify-center shadow-lg">
+                  <i id="main-play-icon" data-lucide="play" class="w-5 h-5 fill-current ml-0.5"></i>
+                </button>
+                <button onclick="nextTrack()" aria-label="Next Track" class="p-2.5 rounded-full bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20 text-slate-800 dark:text-white transition">
+                  <i data-lucide="skip-forward" class="w-5 h-5"></i>
+                </button>
+
+                <!-- Volume Control -->
+                <div class="flex items-center gap-2 ml-auto bg-slate-100 dark:bg-white/5 px-3 py-1.5 rounded-full border border-slate-200 dark:border-white/10">
+                  <button type="button" onclick="toggleMute()" id="mute-toggle-btn" aria-label="Mute or Unmute" class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition">
+                    <i data-lucide="volume-2" class="w-4 h-4"></i>
+                  </button>
+                  <input id="volume-slider" type="range" min="0" max="100" value="85" oninput="updateVolume(this.value)" aria-label="Volume" class="w-20 accent-orange-500 cursor-pointer h-1 bg-slate-300 dark:bg-slate-700 rounded-lg" />
+                  <span id="volume-percent-label" class="text-[10px] font-mono font-semibold text-slate-600 dark:text-slate-400 w-7 text-right">85%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tracklist Selector & GitHub MP3 Tip -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between px-1">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Islamabad Sessions Playlist</h4>
+            <span class="text-[11px] text-zinc-500">Tap any track to play</span>
+          </div>
+          <div id="playlist-container" class="space-y-2">
+            <!-- Populated via JS -->
+          </div>
+          <p class="text-[11px] text-zinc-500 dark:text-zinc-400 px-1">
+            💡 <strong>GitHub Tip:</strong> You can also drop your own <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">.mp3</code> files into a <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">music/</code> folder next to <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">index.html</code> and add their filenames to <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">MUSIC_TRACKS</code>.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           TAB 4: INTERACTIVE SPATIAL DESK & SAVED COLLECTION
+      ========================================================== -->
+      <section id="panel-saved" class="tab-panel hidden px-4 sm:px-6 pt-4 space-y-6">
+        <!-- Interactive Draggable Spatial Desk Canvas (Creative New Interaction!) -->
+        <div class="oneui-card bg-white/90 dark:bg-obsidianCard/90 glass-panel border border-slate-200 dark:border-slate-800 p-4 shadow-xl space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="font-display font-extrabold text-base flex items-center gap-2">
+                <i data-lucide="move" class="w-4 h-4 text-orange-500"></i>
+                <span>Wasiq's Interactive Desk Canvas</span>
+              </h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Drag & toss the cards around! Tap any card to trigger a surprise.</p>
+            </div>
+            <button onclick="resetSpatialDesk()" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-orange-500/15 hover:text-orange-500 transition">
+              Reset Desk
+            </button>
+          </div>
+
+          <div id="spatial-desk-arena" class="relative h-72 sm:h-80 w-full rounded-3xl bg-gradient-to-br from-white via-orange-50/70 to-sky-50/70 dark:from-slate-950 dark:via-orange-950/20 dark:to-indigo-950/30 border border-dashed border-slate-300 dark:border-slate-700 overflow-hidden">
+            <!-- Draggable Card 1: Islamabad Coordinates -->
+            <div data-init-x="16" data-init-y="18" style="left: 16px; top: 18px; transform: rotate(-3deg);"
+                 onclick="showToast('📍 33.6844° N, 73.0479° E — Islamabad, Pakistan')"
+                 class="spatial-card absolute cursor-grab p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-teal-500/30 shadow-lg w-44">
+              <span class="text-lg">🏔️</span>
+              <p class="font-display font-bold text-xs mt-1">Islamabad, PK</p>
+              <p class="text-[10px] text-slate-500">33.6844° N • Margalla</p>
+            </div>
+
+            <!-- Draggable Card 2: Hardcover Book -->
+            <div data-init-x="190" data-init-y="32" style="left: 190px; top: 32px; transform: rotate(4deg);"
+                 onclick="switchTab('books')"
+                 class="spatial-card absolute cursor-grab p-3.5 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white shadow-lg w-44">
+              <span class="text-lg">📚</span>
+              <p class="font-display font-bold text-xs mt-1">24 Books Read</p>
+              <p class="text-[10px] text-amber-100">Tap to open Bookshelf</p>
+            </div>
+
+            <!-- Draggable Card 3: SoundCloud Vinyl -->
+            <div data-init-x="48" data-init-y="148" style="left: 48px; top: 148px; transform: rotate(2deg);"
+                 onclick="toggleMusicPlay()"
+                 class="spatial-card absolute cursor-grab p-3.5 rounded-2xl bg-white dark:bg-zinc-950 text-slate-900 dark:text-white border border-orange-500/40 shadow-lg w-48">
+              <div class="flex items-center gap-2">
+                <span class="text-lg">🎧</span>
+                <div>
+                  <p class="font-display font-bold text-xs text-orange-600 dark:text-orange-400">Lo-Fi Vinyl Deck</p>
+                  <p class="text-[10px] text-slate-500 dark:text-slate-400">Tap to spin / pause</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Draggable Card 4: Chai & Code -->
+            <div data-init-x="230" data-init-y="165" style="left: 230px; top: 165px; transform: rotate(-4deg);"
+                 onclick="openDMModal()"
+                 class="spatial-card absolute cursor-grab p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-pink-500/30 shadow-lg w-40">
+              <span class="text-lg">☕</span>
+              <p class="font-display font-bold text-xs mt-1">Chai in F-7</p>
+              <p class="text-[10px] text-pink-500 font-semibold">Tap to send a DM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bookmarked Posts Section -->
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-display font-bold text-base flex items-center gap-2">
+              <i data-lucide="bookmark" class="w-4 h-4 text-pink-500"></i>
+              <span>Saved Collection</span>
+            </h3>
+            <span id="saved-count-label" class="text-xs text-zinc-500">0 saved</span>
+          </div>
+          <div id="saved-posts-container" class="grid grid-cols-3 gap-2">
+            <!-- Dynamically shows saved posts from the grid -->
+          </div>
+        </div>
+
+        <!-- Interactive Journey Timeline in Islamabad -->
+        <div class="p-5 rounded-2xl bg-white dark:bg-obsidianCard border border-zinc-200 dark:border-zinc-800 space-y-4">
+          <h3 class="font-display font-bold text-base flex items-center gap-2">
+            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-500"></i>
+            <span>Life & Journey in Islamabad</span>
+          </h3>
+
+          <div class="relative pl-6 border-l-2 border-zinc-200 dark:border-zinc-800 space-y-5">
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-pink-500 ring-4 ring-zinc-50 dark:ring-obsidianCard"></span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-pink-500">Present • Islamabad</span>
+              <h4 class="font-semibold text-sm mt-0.5">Building Interactive Web Apps & Deep Reading</h4>
+              <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Exploring front-end craft, curating book notes, and unwinding with evening walks near Trail 3 & F-7 cafes.</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-sky-500 ring-4 ring-zinc-50 dark:ring-obsidianCard"></span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-sky-500">2024 – 2025</span>
+              <h4 class="font-semibold text-sm mt-0.5">24+ Books & Open-Source Projects</h4>
+              <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Started documenting summaries on behavioral psychology, clean UI architecture, and minimalist productivity.</p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-amber-500 ring-4 ring-zinc-50 dark:ring-obsidianCard"></span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-500">Roots • ISB</span>
+              <h4 class="font-semibold text-sm mt-0.5">Faisal Mosque Sunsets & First Lines of Code</h4>
+              <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Fell in love with problem-solving, photography walks across the capital, and late-night lo-fi study playlists.</p>
+            </div>
+          </div>
+
+          <!-- Skills & Interests Tags -->
+          <div class="pt-2">
+            <p class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 mb-2">Interests & Stack</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">HTML5 / Tailwind CSS</span>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">JavaScript (ES6+)</span>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">UI/UX Design</span>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">Non-Fiction & Literature</span>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">Islamabad Photography</span>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">Lo-Fi Curation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Persistent Floating Mini-Player Bar (High-Contrast White Glass) -->
+    <div id="floating-mini-player" class="hidden fixed bottom-20 md:bottom-5 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-md px-4 py-2.5 rounded-3xl bg-white/95 dark:bg-slate-950/95 text-slate-900 dark:text-white border border-slate-200 dark:border-teal-500/30 shadow-2xl glass-panel flex items-center justify-between gap-3">
+      <div onclick="switchTab('music')" class="flex items-center gap-3 min-w-0 flex-1 cursor-pointer">
+        <div class="w-9 h-9 rounded-full vinyl-grooves animate-spin-slow flex items-center justify-center shrink-0 border border-slate-300 dark:border-slate-700">
+          <div class="w-3 h-3 rounded-full bg-orange-500"></div>
+        </div>
+        <div class="min-w-0">
+          <p id="float-mini-title" class="text-xs font-bold truncate">Gymnopédie No. 1 (ISB Rain)</p>
+          <p id="float-mini-time" class="text-[10px] text-orange-600 dark:text-teal-300 font-mono font-semibold">0:00 / 3:05 • Tap to open player</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button onclick="toggleMusicPlay()" aria-label="Play or pause" class="p-2 rounded-full sc-gradient text-white hover:scale-105 transition shadow">
+          <i id="float-mini-icon" data-lucide="pause" class="w-3.5 h-3.5 fill-current"></i>
+        </button>
+        <button onclick="nextTrack()" aria-label="Next track" class="p-2 rounded-full bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20 transition">
+          <i data-lucide="skip-forward" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Floating One UI / iOS Dock Navigation Bar -->
+    <nav class="fixed bottom-3 inset-x-4 z-30 md:hidden bg-white/90 dark:bg-obsidianCard/90 glass-panel border border-slate-200 dark:border-slate-800 rounded-[28px] px-5 py-2.5 flex items-center justify-between shadow-2xl">
+      <button onclick="switchTab('posts')" class="mob-nav-btn p-2 text-teal-500" aria-label="Posts">
+        <i data-lucide="layout-grid" class="w-6 h-6"></i>
+      </button>
+      <button onclick="switchTab('books')" class="mob-nav-btn p-2 text-slate-500" aria-label="Bookshelf">
+        <i data-lucide="book-open" class="w-6 h-6"></i>
+      </button>
+      <button onclick="switchTab('music')" class="mob-nav-btn p-2 text-slate-500 relative" aria-label="Music Lounge">
+        <i data-lucide="headphones" class="w-6 h-6"></i>
+      </button>
+      <button onclick="switchTab('saved')" class="mob-nav-btn p-2 text-slate-500" aria-label="Saved">
+        <i data-lucide="bookmark" class="w-6 h-6"></i>
+      </button>
+      <button onclick="openControlCenter()" class="p-1.5 rounded-2xl bg-gradient-to-tr from-teal-500 to-indigo-500 text-white shadow" aria-label="Control Center">
+        <i data-lucide="sliders-horizontal" class="w-5 h-5"></i>
+      </button>
+    </nav>
+  </div>
+
+  <!-- =========================================================
+       MODAL 5: iOS CONTROL CENTER & SAMSUNG ONE UI QUICK PANEL
+  ========================================================== -->
+  <div id="control-center-modal" class="fixed inset-0 z-[115] hidden bg-black/60 glass-panel flex items-start justify-end p-4 sm:p-6" onclick="if(event.target===this) closeControlCenter()">
+    <div class="w-full max-w-xs mt-10 bg-white/90 dark:bg-obsidianCard/95 glass-panel rounded-[32px] p-5 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h4 class="font-display font-extrabold text-sm">Aurora Control Center</h4>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">iOS + One UI Display Controls</p>
+        </div>
+        <button onclick="closeControlCenter()" class="p-2 rounded-full bg-slate-200/70 dark:bg-slate-800 hover:opacity-80">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- 2x2 Quick Toggles Grid -->
+      <div class="grid grid-cols-2 gap-2.5 text-xs">
+        <button onclick="toggleTheme()" class="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col items-start gap-2 hover:border-teal-500/50 transition">
+          <div class="p-2 rounded-xl bg-indigo-500/15 text-indigo-500">
+            <i data-lucide="moon" class="w-4 h-4"></i>
+          </div>
+          <div class="text-left">
+            <p class="font-bold">Appearance</p>
+            <p id="theme-label" class="text-[10px] text-slate-500">Dark Mode</p>
+          </div>
+        </button>
+
+        <button onclick="toggleAuroraGlow()" class="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col items-start gap-2 hover:border-teal-500/50 transition">
+          <div class="p-2 rounded-xl bg-teal-500/15 text-teal-500">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </div>
+          <div class="text-left">
+            <p class="font-bold">Aurora Glow</p>
+            <p id="aurora-status-label" class="text-[10px] text-teal-500 font-semibold">Active</p>
+          </div>
+        </button>
+
+        <button onclick="toggleMusicPlay()" class="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col items-start gap-2 hover:border-teal-500/50 transition">
+          <div class="p-2 rounded-xl bg-sky-500/15 text-sky-500">
+            <i data-lucide="music" class="w-4 h-4"></i>
+          </div>
+          <div class="text-left">
+            <p class="font-bold">Lo-Fi Audio</p>
+            <p id="cc-audio-label" class="text-[10px] text-slate-500">Tap to Play</p>
+          </div>
+        </button>
+
+        <button onclick="closeControlCenter(); openDMModal();" class="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col items-start gap-2 hover:border-teal-500/50 transition">
+          <div class="p-2 rounded-xl bg-emerald-500/15 text-emerald-500">
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </div>
+          <div class="text-left">
+            <p class="font-bold">Say Salam</p>
+            <p class="text-[10px] text-slate-500">Open Chat</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- iOS Vertical/Horizontal Brightness & Volume Sliders -->
+      <div class="space-y-3 p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <div class="space-y-1">
+          <div class="flex justify-between text-[11px] font-semibold">
+            <span class="flex items-center gap-1.5"><i data-lucide="sun" class="w-3.5 h-3.5 text-amber-500"></i> Display Brightness</span>
+            <span id="cc-brightness-val">100%</span>
+          </div>
+          <input type="range" min="65" max="105" value="100" oninput="updateDisplayBrightness(this.value)" class="w-full h-1.5 rounded-lg accent-teal-500 cursor-pointer" />
+        </div>
+
+        <div class="space-y-1">
+          <div class="flex justify-between text-[11px] font-semibold">
+            <span class="flex items-center gap-1.5"><i data-lucide="volume-2" class="w-3.5 h-3.5 text-teal-500"></i> Media Volume</span>
+            <span id="cc-vol-val">85%</span>
+          </div>
+          <input type="range" min="0" max="100" value="85" oninput="updateVolume(this.value); document.getElementById('volume-slider').value=this.value;" class="w-full h-1.5 rounded-lg accent-indigo-500 cursor-pointer" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 1: FULL-SCREEN INSTAGRAM STORY VIEWER
+  ========================================================== -->
+  <div id="story-modal" class="fixed inset-0 z-[125] hidden bg-slate-950/95 glass-panel flex items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeStoryViewer()">
+    <div class="relative w-full h-full sm:w-[390px] sm:h-[690px] sm:rounded-[32px] overflow-hidden bg-slate-900 text-white shadow-2xl flex flex-col justify-between select-none"
+         onmousedown="pauseStory()" onmouseup="resumeStory()" ontouchstart="pauseStory()" ontouchend="resumeStory()">
+      <!-- Dynamic Gradient & SVG Artwork Background -->
+      <div id="story-visual-bg" class="absolute inset-0 transition-all duration-500"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/75 pointer-events-none"></div>
+
+      <!-- Top Progress Bars & Author Info -->
+      <div class="relative z-20 p-4 space-y-3">
+        <div id="story-progress-bars" class="grid gap-1.5"></div>
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full sc-gradient p-[1.5px]">
+              <div class="w-full h-full rounded-full bg-slate-950 flex items-center justify-center text-[11px] font-bold">MW</div>
+            </div>
+            <div>
+              <p id="story-category-title" class="text-xs font-bold leading-none">ISB Diaries</p>
+              <p id="story-location" class="text-[10px] text-white/75 mt-0.5">Islamabad, PK</p>
+            </div>
+            <span id="story-paused-pill" class="hidden text-[10px] px-2 py-0.5 rounded-full bg-white/20 font-semibold">Paused</span>
+          </div>
+          <button onclick="event.stopPropagation(); closeStoryViewer();" aria-label="Close Story" class="p-2 rounded-full bg-black/30 hover:bg-black/50 transition">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Left/Right Tap Navigation Zones -->
+      <div class="absolute inset-y-20 inset-x-0 z-10 grid grid-cols-2">
+        <div onclick="event.stopPropagation(); prevStorySlide();" class="cursor-pointer"></div>
+        <div onclick="event.stopPropagation(); nextStorySlide();" class="cursor-pointer"></div>
+      </div>
+
+      <!-- Center Story Card Content -->
+      <div class="relative z-20 px-6 my-auto space-y-2.5 pointer-events-none">
+        <span id="story-tag" class="inline-block text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-white/15 backdrop-blur-md">Islamabad</span>
+        <h3 id="story-headline" class="font-display font-extrabold text-2xl leading-tight">Golden Hour at Faisal Mosque</h3>
+        <p id="story-body" class="text-sm text-white/90 leading-relaxed">Nothing beats the calm breeze coming down from Margalla Hills.</p>
+      </div>
+
+      <!-- Bottom Quick Emoji Reactions -->
+      <div class="relative z-20 p-4 flex items-center justify-between gap-2" onclick="event.stopPropagation()">
+        <div id="story-emoji-stream" class="pointer-events-none absolute bottom-16 right-6 w-16 h-44"></div>
+        <button onclick="closeStoryViewer(); openDMModal();" class="flex-1 text-left px-4 py-2.5 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 text-xs text-white/90 transition">
+          Reply to Muhammad Wasiq...
+        </button>
+        <div class="flex items-center gap-1.5 text-lg">
+          <button onclick="triggerStoryEmoji('❤️')" class="p-1.5 hover:scale-125 transition">❤️</button>
+          <button onclick="triggerStoryEmoji('🔥')" class="p-1.5 hover:scale-125 transition">🔥</button>
+          <button onclick="triggerStoryEmoji('📚')" class="p-1.5 hover:scale-125 transition">📚</button>
+          <button onclick="triggerStoryEmoji('🏔️')" class="p-1.5 hover:scale-125 transition">🏔️</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: INSTAGRAM POST DETAIL & DOUBLE-TAP MODAL
+  ========================================================== -->
+  <div id="post-modal" class="fixed inset-0 z-[95] hidden bg-black/80 glass-panel flex items-center justify-center p-3 sm:p-6" onclick="if(event.target===this) closePostModal()">
+    <div class="w-full max-w-3xl bg-white dark:bg-obsidianCard rounded-2xl overflow-hidden border border-zinc-200 dark:border-zinc-800 shadow-2xl grid grid-cols-1 md:grid-cols-12 max-h-[90vh]">
+      <!-- Left: Visual Artwork with Double-Tap Heart -->
+      <div ondblclick="doubleTapLikePost()" class="md:col-span-7 relative bg-zinc-950 flex items-center justify-center aspect-square md:aspect-auto min-h-[280px] cursor-pointer select-none overflow-hidden">
+        <div id="modal-post-art" class="w-full h-full"></div>
+        <!-- Animated Burst Heart -->
+        <div id="modal-heart-burst" class="hidden absolute top-1/2 left-1/2 pointer-events-none z-20">
+          <svg class="w-24 h-24 text-white drop-shadow-2xl fill-current" viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+        <span class="absolute bottom-3 left-3 text-[10px] font-medium px-2.5 py-1 rounded-full bg-black/60 text-white/80 pointer-events-none">
+          Double-tap photo to like
+        </span>
+      </div>
+
+      <!-- Right: Caption, Live Comments & Actions -->
+      <div class="md:col-span-5 flex flex-col justify-between max-h-[55vh] md:max-h-[85vh]">
+        <!-- Post Author Header -->
+        <div class="p-3.5 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full ig-story-ring p-[1.5px]">
+              <div class="w-full h-full rounded-full bg-zinc-900 text-white text-[11px] font-bold flex items-center justify-center">MW</div>
+            </div>
+            <div>
+              <p class="text-xs font-bold flex items-center gap-1">
+                muhammad.wasiq
+                <svg class="w-3.5 h-3.5 text-sky-500 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/></svg>
+              </p>
+              <p id="modal-post-location" class="text-[11px] text-zinc-500">Islamabad, Pakistan</p>
+            </div>
+          </div>
+          <button onclick="closePostModal()" aria-label="Close post" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Scrollable Caption + Comments Thread -->
+        <div class="p-3.5 overflow-y-auto flex-1 space-y-3 text-xs">
+          <div class="leading-relaxed">
+            <span class="font-bold mr-1.5">muhammad.wasiq</span>
+            <span id="modal-post-caption" class="text-zinc-700 dark:text-zinc-300"></span>
+            <p id="modal-post-tags" class="text-sky-500 mt-1 font-medium"></p>
+          </div>
+          <hr class="border-zinc-200 dark:border-zinc-800" />
+          <div id="modal-comments-list" class="space-y-2.5">
+            <!-- Comments populated here -->
+          </div>
+        </div>
+
+        <!-- Bottom Like/Save Bar & Add Comment Input -->
+        <div class="border-t border-zinc-200 dark:border-zinc-800 p-3 space-y-2.5 bg-zinc-50/60 dark:bg-zinc-900/50">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3.5">
+              <button onclick="toggleCurrentPostLike()" id="modal-like-btn" aria-label="Like post" class="hover:scale-110 transition">
+                <i data-lucide="heart" class="w-5 h-5"></i>
+              </button>
+              <button onclick="document.getElementById('modal-comment-input').focus()" aria-label="Comment" class="hover:scale-110 transition">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+              </button>
+              <button onclick="shareProfile()" aria-label="Share" class="hover:scale-110 transition">
+                <i data-lucide="send" class="w-5 h-5"></i>
+              </button>
+            </div>
+            <button onclick="toggleCurrentPostSave()" id="modal-save-btn" aria-label="Save post" class="hover:scale-110 transition">
+              <i data-lucide="bookmark" class="w-5 h-5"></i>
+            </button>
+          </div>
+
+          <p id="modal-post-likes" class="text-xs font-bold">142 likes</p>
+
+          <form onsubmit="submitPostComment(event)" class="flex items-center gap-2 pt-1 border-t border-zinc-200 dark:border-zinc-800">
+            <input id="modal-comment-input" type="text" required placeholder="Add a comment..." class="flex-1 bg-transparent text-xs py-1.5 focus:outline-none" />
+            <button type="submit" class="text-xs font-bold text-sky-500 hover:text-sky-400 px-1">Post</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 3: INTERACTIVE DIRECT MESSAGE (DM) CHAT DRAWER
+  ========================================================== -->
+  <div id="dm-modal" class="fixed inset-0 z-[95] hidden bg-black/75 glass-panel flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeDMModal()">
+    <div class="w-full sm:max-w-md h-[82vh] sm:h-[560px] bg-white dark:bg-obsidianCard rounded-t-3xl sm:rounded-3xl border border-zinc-200 dark:border-zinc-800 shadow-2xl flex flex-col overflow-hidden">
+      <!-- DM Header -->
+      <div class="p-4 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="relative">
+            <div class="w-10 h-10 rounded-full ig-story-ring p-[2px]">
+              <div class="w-full h-full rounded-full bg-zinc-900 text-white font-bold text-xs flex items-center justify-center">MW</div>
+            </div>
+            <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-obsidianCard"></span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm flex items-center gap-1">
+              Muhammad Wasiq
+              <svg class="w-3.5 h-3.5 text-sky-500 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/></svg>
+            </h4>
+            <p class="text-[11px] text-emerald-500 font-medium">Active now • Islamabad, PK</p>
+          </div>
+        </div>
+        <button onclick="closeDMModal()" aria-label="Close DM" class="p-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Chat Messages Feed -->
+      <div id="dm-messages" class="flex-1 p-4 overflow-y-auto space-y-3 text-xs">
+        <div class="text-center text-[11px] text-zinc-400 my-2">Today • Direct Message</div>
+        <div class="flex items-end gap-2 max-w-[82%]">
+          <div class="w-6 h-6 rounded-full bg-zinc-800 text-white text-[10px] font-bold flex items-center justify-center shrink-0">MW</div>
+          <div class="p-3 rounded-2xl rounded-bl-sm bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-100 leading-relaxed">
+            Assalam-o-Alaikum! 👋 Welcome to my interactive portfolio. Feel free to ask about books, Islamabad spots, or web projects!
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Prompt Chips -->
+      <div class="px-3 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar border-t border-zinc-100 dark:border-zinc-800/70">
+        <button onclick="sendQuickDM('What book are you reading right now? 📚')" class="shrink-0 px-2.5 py-1 rounded-full text-[11px] bg-zinc-100 dark:bg-zinc-800 hover:bg-pink-500/15 hover:text-pink-500 transition">📚 Current book?</button>
+        <button onclick="sendQuickDM('Best coffee & reading spot in Islamabad? ☕')" class="shrink-0 px-2.5 py-1 rounded-full text-[11px] bg-zinc-100 dark:bg-zinc-800 hover:bg-pink-500/15 hover:text-pink-500 transition">☕ Best ISB spot?</button>
+        <button onclick="sendQuickDM('Let’s collaborate on a project! 💻')" class="shrink-0 px-2.5 py-1 rounded-full text-[11px] bg-zinc-100 dark:bg-zinc-800 hover:bg-pink-500/15 hover:text-pink-500 transition">💻 Collaborate</button>
+      </div>
+
+      <!-- Message Input -->
+      <form onsubmit="handleSendDM(event)" class="p-3 border-t border-zinc-200 dark:border-zinc-800 flex items-center gap-2">
+        <input id="dm-input" type="text" required placeholder="Message Muhammad Wasiq..." class="flex-1 px-4 py-2.5 rounded-full text-xs bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 focus:outline-none focus:border-sky-500" />
+        <button type="submit" class="px-4 py-2.5 rounded-full text-xs font-bold bg-sky-500 hover:bg-sky-600 text-white transition">
+          Send
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 4: INSTAGRAM NOTE UPDATER MODAL
+  ========================================================== -->
+  <div id="note-modal" class="fixed inset-0 z-[95] hidden bg-black/75 glass-panel flex items-center justify-center p-4" onclick="if(event.target===this) closeNoteModal()">
+    <div class="w-full max-w-sm bg-white dark:bg-obsidianCard rounded-3xl p-5 border border-zinc-200 dark:border-zinc-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h4 class="font-display font-bold text-base">Leave a Note on Profile</h4>
+        <button onclick="closeNoteModal()" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p class="text-xs text-zinc-500 dark:text-zinc-400">Share a 60-character thought or greeting visible above Muhammad Wasiq's avatar.</p>
+      <form onsubmit="saveCustomNote(event)" class="space-y-3">
+        <input id="note-input" type="text" maxlength="60" required placeholder="e.g., Greetings from Lahore! Love the bookshelf 🙌" class="w-full px-3.5 py-2.5 rounded-xl text-xs bg-zinc-100 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-700 focus:outline-none focus:border-pink-500" />
+        <div class="flex justify-end gap-2">
+          <button type="button" onclick="resetDefaultNote()" class="px-3 py-2 rounded-xl text-xs font-medium text-zinc-500 hover:bg-zinc-100 dark:hover:bg-zinc-800">Reset Default</button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-pink-500 to-amber-500 text-white">Share Note</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: STATE, INTERACTIVITY & WEB AUDIO SYNTH
+  ========================================================== -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. CURATED DATA (Stories, Posts with Inline SVG Art, Books, Tracks)
+    // ---------------------------------------------------------
+    const STORY_HIGHLIGHTS = [
+      {
+        id: 'isb',
+        title: 'ISB Diaries',
+        emoji: '🏔️',
+        seen: false,
+        slides: [
+          {
+            tag: 'Islamabad • 6:15 PM',
+            location: 'Faisal Mosque, Islamabad',
+            headline: 'Golden Hour at Faisal Mosque',
+            body: 'Nothing beats the calm breeze coming down from Margalla Hills right before Maghrib.',
+            bgGradient: 'linear-gradient(135deg, #1e1b4b 0%, #9d174d 55%, #f59e0b 100%)',
+            svg: `<svg viewBox="0 0 400 700" class="w-full h-full opacity-40"><polygon points="200,220 110,430 290,430" fill="#fff"/><rect x="95" y="180" width="8" height="250" fill="#fff"/><rect x="297" y="180" width="8" height="250" fill="#fff"/></svg>`
+          },
+          {
+            tag: 'Margalla Hills • 7:40 AM',
+            location: 'Trail 3, Islamabad',
+            headline: 'Morning Mist & Fresh Air',
+            body: 'Starting the weekend with a brisk hike above the capital skyline.',
+            bgGradient: 'linear-gradient(135deg, #064e3b 0%, #0f766e 60%, #1e293b 100%)',
+            svg: `<svg viewBox="0 0 400 700" class="w-full h-full opacity-35"><path d="M0 420 L130 260 L260 400 L340 290 L400 380 L400 700 L0 700 Z" fill="#a7f3d0"/></svg>`
+          }
+        ]
+      },
+      {
+        id: 'reading',
+        title: 'Reading',
+        emoji: '📚',
+        seen: false,
+        slides: [
+          {
+            tag: 'Currently Reading • 68%',
+            location: 'F-7 Markaz Cafe, ISB',
+            headline: 'Atomic Habits — James Clear',
+            body: '“You do not rise to the level of your goals. You fall to the level of your systems.”',
+            bgGradient: 'linear-gradient(135deg, #451a03 0%, #b45309 55%, #1c1917 100%)',
+            svg: `<svg viewBox="0 0 400 700" class="w-full h-full opacity-30"><rect x="95" y="240" width="210" height="250" rx="16" fill="#fef3c7"/></svg>`
+          },
+          {
+            tag: '2026 Goal • 24 Books',
+            location: 'Personal Library, ISB',
+            headline: '24 Books Completed This Year',
+            body: 'From behavioral psychology to timeless classics—check out my full reviews in the Bookshelf tab.',
+            bgGradient: 'linear-gradient(135deg, #172554 0%, #1d4ed8 60%, #0f172a 100%)',
+            svg: `<svg viewBox="0 0 400 700" class="w-full h-full opacity-30"><circle cx="200" cy="330" r="120" fill="#93c5fd"/></svg>`
+          }
+        ]
+      },
+      {
+        id: 'music',
+        title: 'Lo-Fi Mix',
+        emoji: '🎧',
+        seen: false,
+        slides: [
+          {
+            tag: 'Now Spinning • MP3 Stream',
+            location: 'Music Lounge Tab',
+            headline: 'Rainy Evening Lo-Fi in ISB',
+            body: 'Tap the Music Lounge tab to stream real lo-fi tracks or upload your own MP3s!',
+            bgGradient: 'linear-gradient(135deg, #311042 0%, #be185d 55%, #09090b 100%)',
+            svg: `<svg viewBox="0 0 400 700" class="w-full h-full opacity-35"><circle cx="200" cy="320" r="130" fill="none" stroke="#fff" stroke-width="18"/></svg>`
+          }
+        ]
+      },
+      {
+        id: 'projects',
+        title: 'Projects',
+        emoji: '💻',
+        seen: false,
+        slides: [
+          {
+            tag: 'Craft & Code',
+            location: 'Islamabad, PK',
+            headline: 'Interactive Web Experiences',
+            body: 'Building responsive, fast, and delightful interfaces with modern JavaScript & Tailwind CSS.',
+            bgGradient: 'linear-gradient(135deg, #09090b 0%, #3730a3 60%, #0284c7 100%)',
+            svg: `<svg viewBox="0 0 400 700" class="w-full h-full opacity-30"><rect x="70" y="250" width="260" height="170" rx="18" fill="#38bdf8"/></svg>`
+          }
+        ]
+      }
+    ];
+
+    // HOW TO ADD YOUR OWN MP3s IN VISUAL STUDIO / GITHUB:
+    // 1. Create a "music" folder in the same directory as index.html
+    // 2. Place your song inside (e.g., music/my-song.mp3)
+    // 3. Add an entry below with url: './music/my-song.mp3'
+    const MUSIC_TRACKS = [
+      {
+        id: 0,
+        title: 'Gymnopédie No. 1 (ISB Rain)',
+        subtitle: 'Erik Satie • Piano & Rain Lounge',
+        url: 'https://upload.wikimedia.org/wikipedia/commons/transcoded/3/35/Erik_Satie_-_gymnopedie_no_1.ogg/Erik_Satie_-_gymnopedie_no_1.ogg.mp3',
+        duration: '3:05',
+        mood: '“Rain tapping against the window in F-6 while turning the pages of a fresh chapter.”',
+        chords: [
+          [261.63, 329.63, 392.00, 493.88],
+          [220.00, 261.63, 329.63, 392.00],
+          [174.61, 220.00, 261.63, 329.63],
+          [196.00, 246.94, 293.66, 349.23]
+        ],
+        tempoMs: 2200
+      },
+      {
+        id: 1,
+        title: 'Clair de Lune (Midnight Study)',
+        subtitle: 'Claude Debussy • Late Night Reading',
+        url: 'https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg.mp3',
+        duration: '5:04',
+        mood: '“Quiet midnight lamp light, hot doodh patti chai, and zero distractions.”',
+        chords: [
+          [293.66, 349.23, 440.00, 523.25],
+          [196.00, 246.94, 293.66, 392.00],
+          [261.63, 329.63, 392.00, 493.88],
+          [220.00, 261.63, 329.63, 440.00]
+        ],
+        tempoMs: 2400
+      },
+      {
+        id: 2,
+        title: 'Nocturne in E-Flat Major',
+        subtitle: 'Frédéric Chopin • Margalla Dusk',
+        url: 'https://upload.wikimedia.org/wikipedia/commons/transcoded/1/12/Chopin_Nocturne_Op._9_No._2_in_E-flat_major.ogg/Chopin_Nocturne_Op._9_No._2_in_E-flat_major.ogg.mp3',
+        duration: '4:33',
+        mood: '“Cruising past Margalla Road as the sky turns amber and violet.”',
+        chords: [
+          [220.00, 277.18, 329.63, 415.30],
+          [185.00, 220.00, 277.18, 329.63],
+          [146.83, 185.00, 220.00, 277.18],
+          [164.81, 207.65, 246.94, 329.63]
+        ],
+        tempoMs: 2000
+      },
+      {
+        id: 3,
+        title: 'Arabesque No. 1 (Focus Flow)',
+        subtitle: 'Claude Debussy • Deep Work Rotation',
+        url: 'https://upload.wikimedia.org/wikipedia/commons/transcoded/9/96/Debussy_-_Arabesque_No._1.ogg/Debussy_-_Arabesque_No._1.ogg.mp3',
+        duration: '4:42',
+        mood: '“Two hours of deep focus with clean code and crisp typography.”',
+        chords: [
+          [261.63, 329.63, 392.00, 493.88],
+          [196.00, 246.94, 293.66, 392.00],
+          [220.00, 261.63, 329.63, 440.00],
+          [174.61, 220.00, 261.63, 329.63]
+        ],
+        tempoMs: 2100
+      }
+    ];
+
+    const POSTS_DATA = [
+      {
+        id: 1,
+        title: 'Twilight at Faisal Mosque',
+        location: 'Faisal Mosque, Islamabad',
+        likes: 284,
+        liked: false,
+        saved: true,
+        caption: 'Evening reflections against the Margalla backdrop. Islamabad never loses its quiet magic at dusk.',
+        tags: '#Islamabad #FaisalMosque #MargallaHills #ISB',
+        comments: [
+          { user: 'ali.hamza', text: 'Best view in the entire city!' },
+          { user: 'sara_reads', text: 'The colors in this frame are unreal ✨' }
+        ],
+        artSVG: `
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover">
+            <defs>
+              <linearGradient id="p1Sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0f172a"/>
+                <stop offset="48%" stop-color="#312e81"/>
+                <stop offset="82%" stop-color="#db2777"/>
+                <stop offset="100%" stop-color="#f59e0b"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#p1Sky)"/>
+            <circle cx="315" cy="95" r="22" fill="#fef08a" opacity="0.9"/>
+            <!-- Margalla Hills -->
+            <path d="M0 285 Q95 215 195 260 T400 230 L400 400 L0 400 Z" fill="#1e1b4b"/>
+            <!-- Faisal Mosque Silhouette -->
+            <polygon points="200,145 125,295 275,295" fill="#f8fafc"/>
+            <polygon points="200,145 200,295 275,295" fill="#e2e8f0"/>
+            <!-- Four Minarets -->
+            <rect x="108" y="115" width="7" height="180" fill="#f8fafc"/>
+            <polygon points="111.5,98 106,115 117,115" fill="#f8fafc"/>
+            <rect x="285" y="115" width="7" height="180" fill="#e2e8f0"/>
+            <polygon points="288.5,98 283,115 294,115" fill="#e2e8f0"/>
+            <rect x="0" y="295" width="400" height="105" fill="#09090b"/>
+          </svg>`
+      },
+      {
+        id: 2,
+        title: 'Sunday Book Stack & Espresso',
+        location: 'F-7 Markaz, Islamabad',
+        likes: 196,
+        liked: false,
+        saved: true,
+        caption: 'Three books currently rotating on my nightstand: Atomic Habits, The Alchemist, and Deep Work. Which one is your favorite?',
+        tags: '#BookLover #ReadingTime #Bibliophile #IslamabadReaders',
+        comments: [
+          { user: 'zainab.books', text: 'Deep Work changed my entire study schedule!' }
+        ],
+        artSVG: `
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover">
+            <defs>
+              <linearGradient id="p2Bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#451a03"/>
+                <stop offset="100%" stop-color="#1c1917"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#p2Bg)"/>
+            <circle cx="200" cy="200" r="145" fill="#78350f" opacity="0.25"/>
+            <!-- Stack of Hardcover Books -->
+            <rect x="95" y="255" width="210" height="34" rx="6" fill="#0284c7"/>
+            <rect x="103" y="262" width="194" height="20" rx="3" fill="#f8fafc"/>
+            <rect x="110" y="218" width="185" height="34" rx="6" fill="#e11d48"/>
+            <rect x="118" y="225" width="169" height="20" rx="3" fill="#fef3c7"/>
+            <rect x="122" y="181" width="160" height="34" rx="6" fill="#d97706"/>
+            <rect x="130" y="188" width="144" height="20" rx="3" fill="#fffbeb"/>
+            <!-- Coffee Mug on Top -->
+            <rect x="172" y="132" width="56" height="48" rx="8" fill="#f4f4f5"/>
+            <path d="M228 142 C244 142, 244 168, 228 168" fill="none" stroke="#f4f4f5" stroke-width="6"/>
+            <path d="M188 118 Q182 105 190 94" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+            <path d="M208 118 Q202 105 210 94" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+          </svg>`
+      },
+      {
+        id: 3,
+        title: 'Late Night Code & Lo-Fi',
+        location: 'Home Studio • ISB',
+        likes: 319,
+        liked: true,
+        saved: false,
+        caption: 'Shipping clean interfaces while rain pours outside. Built a Web Audio lo-fi synthesizer right into this portfolio!',
+        tags: '#WebDev #CodingLife #UIUX #JavaScript #NightOwl',
+        comments: [
+          { user: 'dev.usman', text: 'That Web Audio synth in the Music tab is super clean 🔥' }
+        ],
+        artSVG: `
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover">
+            <defs>
+              <linearGradient id="p3Bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#09090b"/>
+                <stop offset="50%" stop-color="#1e1b4b"/>
+                <stop offset="100%" stop-color="#311042"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#p3Bg)"/>
+            <!-- Laptop Window -->
+            <rect x="65" y="90" width="270" height="185" rx="14" fill="#18181b" stroke="#6366f1" stroke-width="3"/>
+            <circle cx="88" cy="110" r="5" fill="#ef4444"/>
+            <circle cx="105" cy="110" r="5" fill="#f59e0b"/>
+            <circle cx="122" cy="110" r="5" fill="#10b981"/>
+            <!-- Code Lines -->
+            <rect x="90" y="135" width="110" height="10" rx="5" fill="#ec4899"/>
+            <rect x="110" y="158" width="165" height="10" rx="5" fill="#38bdf8"/>
+            <rect x="110" y="181" width="130" height="10" rx="5" fill="#a78bfa"/>
+            <rect x="90" y="204" width="90" height="10" rx="5" fill="#34d399"/>
+            <rect x="90" y="227" width="145" height="10" rx="5" fill="#fbbf24"/>
+            <!-- Laptop Base -->
+            <path d="M40 278 L360 278 L342 296 L58 296 Z" fill="#3f3f46"/>
+          </svg>`
+      },
+      {
+        id: 4,
+        title: 'Trail 5 Monsoon Mist',
+        location: 'Trail 5, Margalla Hills',
+        likes: 245,
+        liked: false,
+        saved: false,
+        caption: 'Hiked up Trail 5 early morning. Cool mist, pine trees, and zero notifications for two hours.',
+        tags: '#MargallaHills #Trail5 #IslamabadNature #Hiking',
+        comments: [],
+        artSVG: `
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover">
+            <defs>
+              <linearGradient id="p4Bg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#064e3b"/>
+                <stop offset="60%" stop-color="#047857"/>
+                <stop offset="100%" stop-color="#022c22"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#p4Bg)"/>
+            <circle cx="120" cy="110" r="42" fill="#a7f3d0" opacity="0.25"/>
+            <path d="M0 240 L110 140 L225 235 L315 155 L400 245 L400 400 L0 400 Z" fill="#065f46"/>
+            <path d="M0 300 Q150 250 270 305 T400 280 L400 400 L0 400 Z" fill="#022c22"/>
+            <!-- Pine Trees -->
+            <polygon points="85,230 65,295 105,295" fill="#022c22"/>
+            <polygon points="315,215 290,295 340,295" fill="#022c22"/>
+          </svg>`
+      },
+      {
+        id: 5,
+        title: 'Analog Vinyl & Rainy Evenings',
+        location: 'E-7, Islamabad',
+        likes: 211,
+        liked: false,
+        saved: false,
+        caption: 'Curating ambient soundscapes that pair effortlessly with chapters of classic literature.',
+        tags: '#LoFiBeats #VinylVibes #StudyMusic #Islamabad',
+        comments: [],
+        artSVG: `
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover">
+            <rect width="400" height="400" fill="#18181b"/>
+            <circle cx="200" cy="200" r="140" fill="#09090b" stroke="#27272a" stroke-width="4"/>
+            <circle cx="200" cy="200" r="110" fill="none" stroke="#27272a" stroke-width="2"/>
+            <circle cx="200" cy="200" r="82" fill="none" stroke="#27272a" stroke-width="2"/>
+            <circle cx="200" cy="200" r="52" fill="#ec4899"/>
+            <circle cx="200" cy="200" r="12" fill="#18181b"/>
+          </svg>`
+      },
+      {
+        id: 6,
+        title: 'Notes from Saeed Book Bank',
+        location: 'F-7 Jinnah Super, Islamabad',
+        likes: 274,
+        liked: false,
+        saved: false,
+        caption: 'Walked in for one bookmark, walked out with three hardcovers. Every reader in Islamabad knows this feeling!',
+        tags: '#SaeedBookBank #Islamabad #BookHaul #ReadingHabit',
+        comments: [
+          { user: 'hamza.isb', text: 'Happens every single time at Jinnah Super 😂' }
+        ],
+        artSVG: `
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover">
+            <defs>
+              <linearGradient id="p6Bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e293b"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#p6Bg)"/>
+            <!-- Open Book Illustration -->
+            <path d="M80 130 Q140 115 200 138 Q260 115 320 130 L320 275 Q260 260 200 282 Q140 260 80 275 Z" fill="#fef3c7"/>
+            <line x1="200" y1="138" x2="200" y2="282" stroke="#d97706" stroke-width="3"/>
+            <line x1="105" y1="165" x2="180" y2="168" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+            <line x1="105" y1="190" x2="180" y2="193" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+            <line x1="105" y1="215" x2="165" y2="217" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+            <line x1="220" y1="168" x2="295" y2="165" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+            <line x1="220" y1="193" x2="295" y2="190" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+            <line x1="220" y1="217" x2="275" y2="215" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+          </svg>`
+      }
+    ];
+
+    const BOOKS_DATA = [
+      {
+        id: 'b1',
+        title: 'Atomic Habits',
+        author: 'James Clear',
+        category: 'reading',
+        badge: 'Currently Reading',
+        progress: 68,
+        pages: '218 / 320 pages',
+        rating: '5.0',
+        coverGradient: 'from-amber-500 to-orange-600',
+        quote: '“Every action you take is a vote for the type of person you wish to become.”',
+        takeaway: 'Focus on 1% daily compounding systems rather than massive short-lived bursts of motivation.'
+      },
+      {
+        id: 'b2',
+        title: 'Deep Work',
+        author: 'Cal Newport',
+        category: 'favorite',
+        badge: 'All-Time Favorite',
+        progress: 100,
+        pages: 'Completed',
+        rating: '5.0',
+        coverGradient: 'from-sky-500 to-indigo-600',
+        quote: '“Clarity about what matters provides clarity about what does not.”',
+        takeaway: 'Guard 2-hour distraction-free morning blocks for coding and deep analytical reading.'
+      },
+      {
+        id: 'b3',
+        title: 'The Alchemist',
+        author: 'Paulo Coelho',
+        category: 'favorite',
+        badge: 'All-Time Favorite',
+        progress: 100,
+        pages: 'Completed',
+        rating: '4.9',
+        coverGradient: 'from-rose-500 to-pink-600',
+        quote: '“And, when you want something, all the universe conspires in helping you to achieve it.”',
+        takeaway: 'A timeless reminder to trust curiosity, embrace the journey, and listen closely to intuition.'
+      },
+      {
+        id: 'b4',
+        title: 'The Psychology of Money',
+        author: 'Morgan Housel',
+        category: 'completed',
+        badge: 'Completed',
+        progress: 100,
+        pages: 'Completed',
+        rating: '4.8',
+        coverGradient: 'from-emerald-500 to-teal-600',
+        quote: '“Doing well with money has a little to do with how smart you are and a lot to do with how you behave.”',
+        takeaway: 'Patience, humility, and long-term compounding matter far more than chasing quick wins.'
+      }
+    ];
+
+    // ---------------------------------------------------------
+    // 2. APP STATE
+    // ---------------------------------------------------------
+    let isFollowing = false;
+    let followerCount = 1482;
+    let activeTab = 'posts';
+    let currentBookFilter = 'all';
+    let expandedBookId = 'b1';
+    let activePostId = null;
+    let isDynamicIslandExpanded = false;
+    let isAuroraGlowEnabled = true;
+
+    // Story Viewer State
+    let activeHighlightIndex = 0;
+    let activeSlideIndex = 0;
+    let storyProgress = 0;
+    let storyTimer = null;
+    let isStoryPaused = false;
+
+    // Real HTML5 Audio + Web Audio API Fallback & Visualizer State
+    let audioEl = null;
+    let audioCtx = null;
+    let masterGain = null;
+    let isMusicPlaying = false;
+    let isUsingSynthFallback = false;
+    let currentTrackIndex = 0;
+    let chordInterval = null;
+    let synthProgressInterval = null;
+    let synthElapsedSec = 0;
+    let streamTimeoutId = null;
+    let chordStep = 0;
+    let currentVolume = 0.85;
+    let previousVolume = 0.85;
+    let visualizerAnimId = null;
+
+    // ---------------------------------------------------------
+    // 3. INITIALIZATION
+    // ---------------------------------------------------------
+    document.addEventListener('DOMContentLoaded', () => {
+      renderHighlights();
+      renderPostsGrid();
+      renderBooksList();
+      initRealAudioPlayer();
+      renderSoundCloudWaveform();
+      renderPlaylist();
+      renderSavedCollection();
+      initSpatialDeskDrag();
+      startIslamabadLiveClock();
+      lucide.createIcons();
+    });
+
+    // ---------------------------------------------------------
+    // 3A. SOUNDCLOUD WAVEFORM & TIMED COMMENTS + SPATIAL DESK
+    // ---------------------------------------------------------
+    const WAVEFORM_HEIGHTS = [
+      24, 38, 52, 44, 68, 82, 60, 48, 76, 92, 85, 64, 50, 72, 95, 88,
+      70, 56, 42, 66, 84, 96, 78, 62, 54, 74, 90, 82, 65, 48, 70, 88,
+      94, 76, 58, 45, 68, 86, 74, 52, 64, 80, 62, 46, 58, 40, 30, 22
+    ];
+
+    const TIMED_WAVEFORM_COMMENTS = [
+      { pct: 14, user: '@sara_reads', text: 'Pure Margalla rain vibes while reading!', avatar: 'SR' },
+      { pct: 46, user: '@ali.hamza', text: 'That piano drop at the midpoint is golden 🔥', avatar: 'AH' },
+      { pct: 78, user: '@zainab.isb', text: 'Best late-night study soundtrack in ISB', avatar: 'ZI' }
+    ];
+
+    function renderSoundCloudWaveform(progressPct = 0) {
+      const container = document.getElementById('sc-waveform-bars');
+      const pinsContainer = document.getElementById('sc-timed-pins');
+      if (!container) return;
+
+      container.innerHTML = WAVEFORM_HEIGHTS.map((h, idx) => {
+        const barPct = (idx / WAVEFORM_HEIGHTS.length) * 100;
+        const isPlayed = barPct <= progressPct;
+        return `<div class="flex-1 rounded-full transition-all duration-150 ${
+          isPlayed ? 'bg-gradient-to-t from-orange-500 to-amber-400' : 'bg-slate-300 dark:bg-slate-700 hover:bg-orange-400/60'
+        }" style="height: ${h}%"></div>`;
+      }).join('');
+
+      if (pinsContainer) {
+        pinsContainer.innerHTML = TIMED_WAVEFORM_COMMENTS.map((c, idx) => `
+          <button type="button"
+                  onclick="selectTimedPin(${idx})"
+                  style="left: ${c.pct}%"
+                  title="${c.user}: ${c.text}"
+                  class="-translate-x-1/2 absolute top-0 w-5 h-5 rounded-full sc-gradient text-white text-[9px] font-extrabold flex items-center justify-center shadow ring-2 ring-white dark:ring-obsidianCard hover:scale-125 transition">
+            ${c.avatar}
+          </button>
+        `).join('');
+      }
+    }
+
+    function selectTimedPin(idx) {
+      const c = TIMED_WAVEFORM_COMMENTS[idx];
+      if (!c) return;
+      seekAudio(c.pct);
+      renderSoundCloudWaveform(c.pct);
+      const ticker = document.getElementById('sc-active-timed-comment');
+      if (ticker) {
+        ticker.innerHTML = `💬 <strong class="text-orange-500">${escapeHTML(c.user)}</strong>: “${escapeHTML(c.text)}”`;
+      }
+    }
+
+    function scrubWaveformClick(event) {
+      const rect = event.currentTarget.getBoundingClientRect();
+      const clickX = event.clientX - rect.left;
+      const pct = Math.max(0, Math.min(100, (clickX / rect.width) * 100));
+      seekAudio(pct);
+      renderSoundCloudWaveform(pct);
+      if (!isMusicPlaying) {
+        toggleMusicPlay();
+      }
+    }
+
+    function addTimedWaveformComment(e) {
+      e.preventDefault();
+      const input = document.getElementById('sc-timed-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const seekBar = document.getElementById('music-seek-bar');
+      const currentPct = seekBar ? Math.max(6, Math.min(94, Number(seekBar.value) || 25)) : 25;
+
+      TIMED_WAVEFORM_COMMENTS.push({
+        pct: currentPct,
+        user: '@visitor.isb',
+        text,
+        avatar: 'YO'
+      });
+
+      input.value = '';
+      renderSoundCloudWaveform(currentPct);
+      selectTimedPin(TIMED_WAVEFORM_COMMENTS.length - 1);
+      showToast('Pinned your comment onto the waveform! 🌊');
+    }
+
+    function initSpatialDeskDrag() {
+      const arena = document.getElementById('spatial-desk-arena');
+      if (!arena) return;
+
+      const cards = arena.querySelectorAll('.spatial-card');
+      cards.forEach(card => {
+        let isDragging = false;
+        let startX = 0, startY = 0, origLeft = 0, origTop = 0;
+
+        card.addEventListener('pointerdown', (e) => {
+          isDragging = true;
+          card.setPointerCapture(e.pointerId);
+          startX = e.clientX;
+          startY = e.clientY;
+          origLeft = parseFloat(card.style.left) || 0;
+          origTop = parseFloat(card.style.top) || 0;
+        });
+
+        card.addEventListener('pointermove', (e) => {
+          if (!isDragging) return;
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          const maxLeft = arena.clientWidth - card.offsetWidth;
+          const maxTop = arena.clientHeight - card.offsetHeight;
+          const nextLeft = Math.max(0, Math.min(maxLeft, origLeft + dx));
+          const nextTop = Math.max(0, Math.min(maxTop, origTop + dy));
+          card.style.left = `${nextLeft}px`;
+          card.style.top = `${nextTop}px`;
+        });
+
+        card.addEventListener('pointerup', (e) => {
+          isDragging = false;
+          card.releasePointerCapture(e.pointerId);
+        });
+      });
+    }
+
+    function resetSpatialDesk() {
+      const arena = document.getElementById('spatial-desk-arena');
+      if (!arena) return;
+      arena.querySelectorAll('.spatial-card').forEach(card => {
+        card.style.left = `${card.dataset.initX}px`;
+        card.style.top = `${card.dataset.initY}px`;
+      });
+      showToast('Spatial Desk cards arranged! ✨');
+    }
+
+    function startIslamabadLiveClock() {
+      const updateClock = () => {
+        const clockEl = document.getElementById('di-clock');
+        if (!clockEl) return;
+        try {
+          clockEl.textContent = new Date().toLocaleTimeString('en-US', {
+            timeZone: 'Asia/Karachi',
+            hour: 'numeric',
+            minute: '2-digit'
+          });
+        } catch (e) {
+          clockEl.textContent = 'ISB Live';
+        }
+      };
+      updateClock();
+      setInterval(updateClock, 15000);
+    }
+
+    function toggleDynamicIsland() {
+      isDynamicIslandExpanded = !isDynamicIslandExpanded;
+      const pill = document.getElementById('dynamic-island-pill');
+      const expanded = document.getElementById('di-expanded');
+      if (!pill || !expanded) return;
+
+      if (isDynamicIslandExpanded) {
+        pill.classList.remove('w-[274px]', 'sm:w-[320px]');
+        pill.classList.add('w-[94%]', 'max-w-md', 'py-3.5');
+        expanded.classList.remove('hidden');
+      } else {
+        pill.classList.add('w-[274px]', 'sm:w-[320px]');
+        pill.classList.remove('w-[94%]', 'max-w-md', 'py-3.5');
+        expanded.classList.add('hidden');
+      }
+      lucide.createIcons();
+    }
+
+    function openControlCenter() {
+      document.getElementById('control-center-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeControlCenter() {
+      document.getElementById('control-center-modal').classList.add('hidden');
+    }
+
+    function toggleAuroraGlow() {
+      isAuroraGlowEnabled = !isAuroraGlowEnabled;
+      const layer = document.getElementById('ambient-aurora-layer');
+      const label = document.getElementById('aurora-status-label');
+      if (layer) layer.style.opacity = isAuroraGlowEnabled ? '1' : '0';
+      if (label) label.textContent = isAuroraGlowEnabled ? 'Active' : 'Off';
+      showToast(isAuroraGlowEnabled ? 'Aurora Ambient Glow Enabled ✨' : 'Aurora Ambient Glow Muted');
+    }
+
+    function updateDisplayBrightness(val) {
+      document.body.style.filter = `brightness(${val}%)`;
+      const label = document.getElementById('cc-brightness-val');
+      if (label) label.textContent = `${val}%`;
+    }
+
+    // ---------------------------------------------------------
+    // 4. TOAST NOTIFICATIONS & THEME TOGGLE
+    // ---------------------------------------------------------
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'px-4 py-2.5 rounded-2xl bg-zinc-900/95 dark:bg-white/95 text-white dark:text-zinc-950 text-xs font-semibold shadow-xl text-center transition-all duration-300 transform translate-y-0 opacity-100';
+      toast.textContent = message;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-10px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 2400);
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      const label = document.getElementById('theme-label');
+      if (label) label.textContent = isDark ? 'Dark' : 'Light';
+      showToast(isDark ? 'Switched to Dark Obsidian Mode' : 'Switched to Clean Light Mode');
+    }
+
+    // ---------------------------------------------------------
+    // 5. PROFILE INTERACTIONS (Follow, Share, Notes)
+    // ---------------------------------------------------------
+    function toggleFollow() {
+      isFollowing = !isFollowing;
+      followerCount += isFollowing ? 1 : -1;
+      document.getElementById('follower-count').textContent = followerCount.toLocaleString();
+
+      const btns = [
+        document.getElementById('follow-btn-desktop'),
+        document.getElementById('follow-btn-mobile')
+      ];
+
+      btns.forEach(btn => {
+        if (!btn) return;
+        if (isFollowing) {
+          btn.textContent = 'Following ✓';
+          btn.classList.remove('bg-sky-500', 'hover:bg-sky-600', 'text-white');
+          btn.classList.add('bg-zinc-200', 'dark:bg-zinc-800', 'text-zinc-900', 'dark:text-white');
+        } else {
+          btn.textContent = 'Follow';
+          btn.classList.add('bg-sky-500', 'hover:bg-sky-600', 'text-white');
+          btn.classList.remove('bg-zinc-200', 'dark:bg-zinc-800', 'text-zinc-900', 'dark:text-white');
+        }
+      });
+
+      showToast(isFollowing ? 'You are now following @muhammad.wasiq' : 'Unfollowed @muhammad.wasiq');
+    }
+
+    function shareProfile() {
+      const url = window.location.href;
+      // Fallback-safe clipboard copy for iFrames & GitHub Pages
+      const tempInput = document.createElement('input');
+      tempInput.value = url;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Profile link copied to clipboard! 📋');
+      } catch (err) {
+        showToast('Ready to share: @muhammad.wasiq');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function openNoteModal() {
+      document.getElementById('note-modal').classList.remove('hidden');
+      document.getElementById('note-input').focus();
+    }
+
+    function closeNoteModal() {
+      document.getElementById('note-modal').classList.add('hidden');
+    }
+
+    function saveCustomNote(e) {
+      e.preventDefault();
+      const val = document.getElementById('note-input').value.trim();
+      if (!val) return;
+      document.getElementById('current-note-text').textContent = val;
+      document.getElementById('note-input').value = '';
+      closeNoteModal();
+      showToast('Profile note updated! 💬');
+    }
+
+    function resetDefaultNote() {
+      document.getElementById('current-note-text').textContent = "Reading 'Atomic Habits' over chai in F-7, ISB ☕📖";
+      closeNoteModal();
+      showToast('Restored Muhammad Wasiq’s default note');
+    }
+
+    // ---------------------------------------------------------
+    // 6. STORY HIGHLIGHTS & FULL-SCREEN STORY VIEWER
+    // ---------------------------------------------------------
+    function renderHighlights() {
+      const container = document.getElementById('highlights-container');
+      container.innerHTML = STORY_HIGHLIGHTS.map((item, idx) => `
+        <button onclick="openStoryViewer(${idx})" class="flex flex-col items-center gap-1.5 shrink-0 group">
+          <div class="p-[2.5px] rounded-full ${item.seen ? 'ig-story-ring-seen' : 'ig-story-ring'} group-hover:scale-105 transition">
+            <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white dark:bg-obsidian flex items-center justify-center text-xl sm:text-2xl border-2 border-zinc-50 dark:border-obsidian">
+              ${item.emoji}
+            </div>
+          </div>
+          <span class="text-[11px] font-medium text-zinc-700 dark:text-zinc-300 max-w-[68px] truncate">${item.title}</span>
+        </button>
+      `).join('');
+    }
+
+    function openStoryViewer(highlightIdx) {
+      activeHighlightIndex = highlightIdx;
+      activeSlideIndex = 0;
+      STORY_HIGHLIGHTS[highlightIdx].seen = true;
+      renderHighlights();
+      document.getElementById('story-modal').classList.remove('hidden');
+      renderStorySlide();
+    }
+
+    function closeStoryViewer() {
+      clearInterval(storyTimer);
+      document.getElementById('story-modal').classList.add('hidden');
+    }
+
+    function renderStorySlide() {
+      clearInterval(storyTimer);
+      storyProgress = 0;
+      isStoryPaused = false;
+      document.getElementById('story-paused-pill').classList.add('hidden');
+
+      const highlight = STORY_HIGHLIGHTS[activeHighlightIndex];
+      const slide = highlight.slides[activeSlideIndex];
+
+      // Build progress bars
+      const barsContainer = document.getElementById('story-progress-bars');
+      barsContainer.style.gridTemplateColumns = `repeat(${highlight.slides.length}, minmax(0, 1fr))`;
+      barsContainer.innerHTML = highlight.slides.map((_, i) => `
+        <div class="h-0.5 bg-white/30 rounded-full overflow-hidden">
+          <div id="story-bar-${i}" class="h-full bg-white transition-all duration-75" style="width: ${i < activeSlideIndex ? '100%' : '0%'}"></div>
+        </div>
+      `).join('');
+
+      document.getElementById('story-category-title').textContent = highlight.title;
+      document.getElementById('story-location').textContent = slide.location;
+      document.getElementById('story-tag').textContent = slide.tag;
+      document.getElementById('story-headline').textContent = slide.headline;
+      document.getElementById('story-body').textContent = slide.body;
+
+      const bgEl = document.getElementById('story-visual-bg');
+      bgEl.style.background = slide.bgGradient;
+      bgEl.innerHTML = slide.svg;
+
+      storyTimer = setInterval(() => {
+        if (isStoryPaused) return;
+        storyProgress += 2;
+        const activeBar = document.getElementById(`story-bar-${activeSlideIndex}`);
+        if (activeBar) activeBar.style.width = `${Math.min(storyProgress, 100)}%`;
+
+        if (storyProgress >= 100) {
+          nextStorySlide();
+        }
+      }, 90);
+    }
+
+    function nextStorySlide() {
+      const highlight = STORY_HIGHLIGHTS[activeHighlightIndex];
+      if (activeSlideIndex < highlight.slides.length - 1) {
+        activeSlideIndex++;
+        renderStorySlide();
+      } else if (activeHighlightIndex < STORY_HIGHLIGHTS.length - 1) {
+        activeHighlightIndex++;
+        STORY_HIGHLIGHTS[activeHighlightIndex].seen = true;
+        renderHighlights();
+        activeSlideIndex = 0;
+        renderStorySlide();
+      } else {
+        closeStoryViewer();
+      }
+    }
+
+    function prevStorySlide() {
+      if (activeSlideIndex > 0) {
+        activeSlideIndex--;
+        renderStorySlide();
+      } else if (activeHighlightIndex > 0) {
+        activeHighlightIndex--;
+        activeSlideIndex = STORY_HIGHLIGHTS[activeHighlightIndex].slides.length - 1;
+        renderStorySlide();
+      }
+    }
+
+    function pauseStory() {
+      isStoryPaused = true;
+      document.getElementById('story-paused-pill').classList.remove('hidden');
+    }
+
+    function resumeStory() {
+      isStoryPaused = false;
+      document.getElementById('story-paused-pill').classList.add('hidden');
+    }
+
+    function triggerStoryEmoji(emoji) {
+      const stream = document.getElementById('story-emoji-stream');
+      const el = document.createElement('div');
+      el.textContent = emoji;
+      el.className = 'text-3xl animate-float-up absolute bottom-0 right-0';
+      el.style.right = `${Math.floor(Math.random() * 45)}px`;
+      stream.appendChild(el);
+      setTimeout(() => el.remove(), 1800);
+    }
+
+    // ---------------------------------------------------------
+    // 7. TAB SWITCHING
+    // ---------------------------------------------------------
+    function switchTab(tabName) {
+      activeTab = tabName;
+
+      // Hide all panels, show selected
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`panel-${tabName}`).classList.remove('hidden');
+
+      // Update iOS segmented pill tabs
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-gradient-to-r', 'from-teal-500', 'to-indigo-500', 'text-white', 'shadow');
+        btn.classList.add('text-slate-500');
+      });
+      const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-gradient-to-r', 'from-teal-500', 'to-indigo-500', 'text-white', 'shadow');
+        activeBtn.classList.remove('text-slate-500');
+      }
+
+      // Update desktop sidebar highlight
+      document.querySelectorAll('.desk-nav-btn').forEach(btn => {
+        btn.classList.remove('bg-teal-500/15', 'text-teal-600', 'dark:text-teal-300', 'border', 'border-teal-500/20', 'font-semibold');
+        btn.classList.add('text-slate-600', 'dark:text-slate-400', 'font-medium');
+      });
+      const activeDesk = document.getElementById(`desk-nav-${tabName}`);
+      if (activeDesk) {
+        activeDesk.classList.add('bg-teal-500/15', 'text-teal-600', 'dark:text-teal-300', 'border', 'border-teal-500/20', 'font-semibold');
+        activeDesk.classList.remove('text-slate-600', 'dark:text-slate-400', 'font-medium');
+      }
+
+      if (tabName === 'saved') renderSavedCollection();
+      updateFloatingMiniPlayerVisibility();
+    }
+
+    // ---------------------------------------------------------
+    // 8. POSTS GRID, DOUBLE-TAP LIKES, COMMENTS & SAVED COLLECTION
+    // ---------------------------------------------------------
+    function renderPostsGrid() {
+      const grid = document.getElementById('posts-grid');
+      if (!grid) return;
+
+      grid.innerHTML = POSTS_DATA.map(post => `
+        <div onclick="openPostModal(${post.id})" class="group relative aspect-square bg-slate-900 overflow-hidden rounded-2xl sm:rounded-3xl cursor-pointer shadow-sm border border-slate-200/60 dark:border-slate-800/80">
+          ${post.artSVG}
+          <div class="absolute inset-0 bg-slate-950/55 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4 text-white font-bold text-xs sm:text-sm">
+            <span class="flex items-center gap-1.5">
+              <i data-lucide="heart" class="w-4 h-4 fill-current text-teal-400"></i>
+              ${post.likes}
+            </span>
+            <span class="flex items-center gap-1.5">
+              <i data-lucide="message-circle" class="w-4 h-4 fill-current"></i>
+              ${post.comments.length}
+            </span>
+          </div>
+          ${post.liked ? `<span class="absolute top-2.5 right-2.5 text-teal-400 drop-shadow"><i data-lucide="heart" class="w-4 h-4 fill-current"></i></span>` : ''}
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function openPostModal(postId) {
+      activePostId = postId;
+      const post = POSTS_DATA.find(p => p.id === postId);
+      if (!post) return;
+
+      document.getElementById('modal-post-art').innerHTML = post.artSVG;
+      document.getElementById('modal-post-location').textContent = post.location;
+      document.getElementById('modal-post-caption').textContent = post.caption;
+      document.getElementById('modal-post-tags').textContent = post.tags;
+      document.getElementById('modal-post-likes').textContent = `${post.likes.toLocaleString()} likes`;
+
+      updatePostModalButtons(post);
+      renderPostComments(post);
+      document.getElementById('post-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closePostModal() {
+      document.getElementById('post-modal').classList.add('hidden');
+      activePostId = null;
+    }
+
+    function updatePostModalButtons(post) {
+      const likeBtn = document.getElementById('modal-like-btn');
+      const saveBtn = document.getElementById('modal-save-btn');
+      likeBtn.innerHTML = `<i data-lucide="heart" class="w-5 h-5 ${post.liked ? 'text-rose-500 fill-current' : ''}"></i>`;
+      saveBtn.innerHTML = `<i data-lucide="bookmark" class="w-5 h-5 ${post.saved ? 'text-amber-500 fill-current' : ''}"></i>`;
+      document.getElementById('modal-post-likes').textContent = `${post.likes.toLocaleString()} likes`;
+    }
+
+    function toggleCurrentPostLike() {
+      const post = POSTS_DATA.find(p => p.id === activePostId);
+      if (!post) return;
+      post.liked = !post.liked;
+      post.likes += post.liked ? 1 : -1;
+      updatePostModalButtons(post);
+      renderPostsGrid();
+      lucide.createIcons();
+    }
+
+    function doubleTapLikePost() {
+      const post = POSTS_DATA.find(p => p.id === activePostId);
+      if (!post) return;
+      if (!post.liked) {
+        post.liked = true;
+        post.likes += 1;
+        updatePostModalButtons(post);
+        renderPostsGrid();
+        lucide.createIcons();
+      }
+      const burst = document.getElementById('modal-heart-burst');
+      burst.classList.remove('hidden', 'animate-heart-burst');
+      void burst.offsetWidth;
+      burst.classList.add('animate-heart-burst');
+      setTimeout(() => burst.classList.add('hidden'), 850);
+    }
+
+    function toggleCurrentPostSave() {
+      const post = POSTS_DATA.find(p => p.id === activePostId);
+      if (!post) return;
+      post.saved = !post.saved;
+      updatePostModalButtons(post);
+      renderSavedCollection();
+      lucide.createIcons();
+      showToast(post.saved ? 'Saved to your collection 🔖' : 'Removed from saved');
+    }
+
+    function renderPostComments(post) {
+      const list = document.getElementById('modal-comments-list');
+      if (!post.comments.length) {
+        list.innerHTML = `<p class="text-zinc-400 italic text-[11px]">No comments yet. Start the conversation!</p>`;
+        return;
+      }
+      list.innerHTML = post.comments.map(c => `
+        <div class="leading-relaxed">
+          <span class="font-bold mr-1.5">${escapeHTML(c.user)}</span>
+          <span class="text-zinc-700 dark:text-zinc-300">${escapeHTML(c.text)}</span>
+        </div>
+      `).join('');
+    }
+
+    function submitPostComment(e) {
+      e.preventDefault();
+      const input = document.getElementById('modal-comment-input');
+      const text = input.value.trim();
+      const post = POSTS_DATA.find(p => p.id === activePostId);
+      if (!text || !post) return;
+
+      post.comments.push({ user: 'visitor.isb', text });
+      input.value = '';
+      renderPostComments(post);
+      renderPostsGrid();
+      showToast('Comment posted 💬');
+    }
+
+    function renderSavedCollection() {
+      const container = document.getElementById('saved-posts-container');
+      const label = document.getElementById('saved-count-label');
+      if (!container) return;
+
+      const savedPosts = POSTS_DATA.filter(p => p.saved);
+      if (label) label.textContent = `${savedPosts.length} saved`;
+
+      if (!savedPosts.length) {
+        container.innerHTML = `
+          <div class="col-span-3 p-6 rounded-2xl border border-dashed border-zinc-300 dark:border-zinc-800 text-center text-xs text-zinc-500">
+            No saved posts yet. Tap the bookmark icon on any post to save it here!
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = savedPosts.map(post => `
+        <div onclick="openPostModal(${post.id})" class="aspect-square rounded-xl overflow-hidden bg-zinc-900 cursor-pointer relative group">
+          ${post.artSVG}
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-xs font-bold px-2 text-center">
+            ${escapeHTML(post.title)}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ---------------------------------------------------------
+    // 9. BOOKSHELF INTERACTIONS & VISITOR RECOMMENDATIONS
+    // ---------------------------------------------------------
+    function filterBooks(filter) {
+      currentBookFilter = filter;
+      document.querySelectorAll('.book-filter-btn').forEach(btn => {
+        btn.classList.remove('bg-white', 'dark:bg-zinc-800', 'shadow-sm', 'text-zinc-900', 'dark:text-white');
+        btn.classList.add('text-zinc-500');
+      });
+      const activeBtn = document.getElementById(`book-filter-${filter}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-white', 'dark:bg-zinc-800', 'shadow-sm', 'text-zinc-900', 'dark:text-white');
+        activeBtn.classList.remove('text-zinc-500');
+      }
+      renderBooksList();
+    }
+
+    function toggleBookExpand(bookId) {
+      expandedBookId = expandedBookId === bookId ? null : bookId;
+      renderBooksList();
+    }
+
+    function renderBooksList() {
+      const container = document.getElementById('books-list');
+      if (!container) return;
+
+      const filtered = currentBookFilter === 'all'
+        ? BOOKS_DATA
+        : BOOKS_DATA.filter(b => b.category === currentBookFilter);
+
+      container.innerHTML = filtered.map(book => {
+        const isExpanded = expandedBookId === book.id;
+        return `
+          <div onclick="toggleBookExpand('${book.id}')" class="cursor-pointer p-4 rounded-2xl bg-white dark:bg-obsidianCard border border-zinc-200 dark:border-zinc-800 hover:border-amber-500/50 transition shadow-sm space-y-3">
+            <div class="flex items-start gap-3.5">
+              <div class="w-12 h-16 rounded-xl bg-gradient-to-br ${book.coverGradient} text-white flex flex-col items-center justify-center shrink-0 shadow-md p-1 text-center">
+                <i data-lucide="book-open" class="w-4 h-4 mb-0.5"></i>
+                <span class="text-[9px] font-bold uppercase tracking-tighter">${book.rating} ★</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400">
+                  ${escapeHTML(book.badge)}
+                </span>
+                <h4 class="font-display font-bold text-sm mt-1 truncate">${escapeHTML(book.title)}</h4>
+                <p class="text-xs text-zinc-500 dark:text-zinc-400">${escapeHTML(book.author)}</p>
+              </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="space-y-1">
+              <div class="flex justify-between text-[11px] text-zinc-500">
+                <span>${escapeHTML(book.pages)}</span>
+                <span class="font-semibold">${book.progress}%</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-zinc-800 overflow-hidden">
+                <div class="h-full rounded-full bg-gradient-to-r ${book.coverGradient}" style="width: ${book.progress}%"></div>
+              </div>
+            </div>
+
+            ${isExpanded ? `
+              <div class="pt-2 border-t border-zinc-200 dark:border-zinc-800 space-y-2 text-xs">
+                <p class="italic text-zinc-700 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-900/80 p-2.5 rounded-xl">${escapeHTML(book.quote)}</p>
+                <p class="text-zinc-600 dark:text-zinc-400"><strong class="text-zinc-900 dark:text-white">Takeaway:</strong> ${escapeHTML(book.takeaway)}</p>
+              </div>
+            ` : `
+              <p class="text-[11px] text-pink-500 font-medium">Tap to read quote & notes →</p>
+            `}
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function handleBookRecommend(e) {
+      e.preventDefault();
+      const input = document.getElementById('rec-book-input');
+      const title = input.value.trim();
+      if (!title) return;
+
+      const list = document.getElementById('visitor-recs-list');
+      const chip = document.createElement('span');
+      chip.className = 'px-2.5 py-1 rounded-full text-[11px] font-medium bg-white dark:bg-zinc-900 border border-amber-500/30 text-amber-600 dark:text-amber-400';
+      chip.textContent = `📖 ${title}`;
+      list.appendChild(chip);
+
+      input.value = '';
+      showToast(`Added "${title}" to Wasiq's reading list! 📚`);
+    }
+
+    // ---------------------------------------------------------
+    // 10. REAL HTML5 MP3 PLAYER + LOCAL UPLOAD + FALLBACK SYNTH
+    // ---------------------------------------------------------
+    function initRealAudioPlayer() {
+      audioEl = document.getElementById('real-audio-player');
+      if (!audioEl) return;
+
+      audioEl.muted = false;
+      audioEl.volume = currentVolume;
+      audioEl.src = MUSIC_TRACKS[0].url;
+
+      // Cancel fallback timeout once real audio actually starts outputting sound
+      audioEl.addEventListener('playing', () => {
+        clearTimeout(streamTimeoutId);
+        if (isUsingSynthFallback) {
+          stopSynthFallback();
+        }
+        const badge = document.getElementById('audio-source-badge');
+        if (badge) {
+          badge.innerHTML = `<i data-lucide="disc" class="w-3 h-3"></i><span>Real MP3 Stream • Live Audio</span>`;
+          lucide.createIcons();
+        }
+      });
+
+      // Real-time progress & duration updates
+      audioEl.addEventListener('timeupdate', () => {
+        if (isUsingSynthFallback || !audioEl.duration || isNaN(audioEl.duration)) return;
+        const pct = (audioEl.currentTime / audioEl.duration) * 100;
+        const seekBar = document.getElementById('music-seek-bar');
+        if (seekBar) seekBar.value = pct;
+        renderSoundCloudWaveform(pct);
+
+        const curStr = formatTime(audioEl.currentTime);
+        const totStr = formatTime(audioEl.duration);
+        document.getElementById('audio-current-time').textContent = curStr;
+        document.getElementById('audio-total-duration').textContent = totStr;
+        document.getElementById('float-mini-time').textContent = `${curStr} / ${totStr} • Tap to open player`;
+      });
+
+      audioEl.addEventListener('loadedmetadata', () => {
+        if (audioEl.duration && !isNaN(audioEl.duration)) {
+          const totStr = formatTime(audioEl.duration);
+          document.getElementById('audio-total-duration').textContent = totStr;
+          MUSIC_TRACKS[currentTrackIndex].duration = totStr;
+          renderPlaylist();
+        }
+      });
+
+      audioEl.addEventListener('ended', () => {
+        nextTrack();
+      });
+
+      // Immediate fallback if network/sandbox blocks external audio
+      audioEl.addEventListener('error', () => {
+        clearTimeout(streamTimeoutId);
+        if (isMusicPlaying && !isUsingSynthFallback) {
+          activateSynthFallback();
+        }
+      });
+    }
+
+    function formatTime(seconds) {
+      if (!seconds || isNaN(seconds) || !isFinite(seconds)) return '0:00';
+      const mins = Math.floor(seconds / 60);
+      const secs = Math.floor(seconds % 60);
+      return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+    }
+
+    function seekAudio(percent) {
+      if (isUsingSynthFallback) {
+        synthElapsedSec = Math.floor((percent / 100) * 140);
+        document.getElementById('audio-current-time').textContent = formatTime(synthElapsedSec);
+        return;
+      }
+      if (!audioEl || !audioEl.duration || isNaN(audioEl.duration)) return;
+      audioEl.currentTime = (percent / 100) * audioEl.duration;
+    }
+
+    function handleLocalAudioUpload(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      files.forEach(file => {
+        const objectUrl = URL.createObjectURL(file);
+        const cleanName = file.name.replace(/\.[^/.]+$/, '');
+        MUSIC_TRACKS.unshift({
+          id: Date.now() + Math.random(),
+          title: cleanName,
+          subtitle: 'Local Audio File • Uploaded from Device',
+          url: objectUrl,
+          duration: 'Local MP3',
+          mood: `“Playing your personal track: ${cleanName}”`,
+          chords: MUSIC_TRACKS[0].chords,
+          tempoMs: 2400
+        });
+      });
+
+      selectTrack(0);
+      showToast(`Loaded ${files.length} local audio track${files.length > 1 ? 's' : ''}! 🎶`);
+    }
+
+    function renderPlaylist() {
+      const container = document.getElementById('playlist-container');
+      container.innerHTML = MUSIC_TRACKS.map((track, idx) => {
+        const active = idx === currentTrackIndex;
+        return `
+          <button onclick="selectTrack(${idx})" class="w-full flex items-center justify-between p-3.5 rounded-2xl border transition text-left ${
+            active
+              ? 'bg-pink-500/10 border-pink-500/40 text-zinc-900 dark:text-white'
+              : 'bg-white dark:bg-obsidianCard border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-700'
+          }">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl ${active ? 'bg-pink-500 text-white' : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-500'} flex items-center justify-center font-bold text-xs shrink-0">
+                ${active && isMusicPlaying ? '❚❚' : idx + 1}
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs sm:text-sm font-bold truncate">${escapeHTML(track.title)}</p>
+                <p class="text-[11px] text-zinc-500 truncate">${escapeHTML(track.subtitle)}</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-mono font-medium text-zinc-400 shrink-0 ml-2">${track.duration}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function initAudioContextAndVisualizer() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(Math.max(0.2, currentVolume * 0.85), audioCtx.currentTime);
+        masterGain.connect(audioCtx.destination);
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      startVisualizerLoop();
+    }
+
+    function startVisualizerLoop() {
+      cancelAnimationFrame(visualizerAnimId);
+      const canvas = document.getElementById('audio-visualizer-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function draw() {
+        visualizerAnimId = requestAnimationFrame(draw);
+        canvas.width = canvas.clientWidth || 300;
+        canvas.height = canvas.clientHeight || 36;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        const barCount = 28;
+        const barWidth = (canvas.width / barCount) - 3;
+        for (let i = 0; i < barCount; i++) {
+          const wave = isMusicPlaying
+            ? Math.max(28, (Math.sin(Date.now() * 0.007 + i * 0.55) * 85 + Math.cos(Date.now() * 0.004 - i * 0.3) * 45 + 115) * Math.max(0.25, currentVolume))
+            : 14;
+          const barHeight = Math.max(4, (wave / 255) * (canvas.height - 6));
+          const x = i * (barWidth + 3);
+          const y = canvas.height - barHeight;
+
+          const grad = ctx.createLinearGradient(0, y, 0, canvas.height);
+          grad.addColorStop(0, '#2dd4bf');
+          grad.addColorStop(1, '#6366f1');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.roundRect(x, y, barWidth, barHeight, 3);
+          ctx.fill();
+        }
+      }
+      draw();
+    }
+
+    function playAmbientChord(frequencies) {
+      if (!audioCtx || !isMusicPlaying || !isUsingSynthFallback) return;
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+
+      // Warm electric piano chords + deep root bass note so it is clearly audible on any speaker
+      frequencies.forEach((freq, i) => {
+        const osc = audioCtx.createOscillator();
+        const noteGain = audioCtx.createGain();
+        const filter = audioCtx.createBiquadFilter();
+
+        osc.type = i === 0 ? 'triangle' : 'sine';
+        const playFreq = i === 0 ? freq * 0.5 : freq;
+        osc.frequency.setValueAtTime(playFreq, now + i * 0.05);
+
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(1400, now);
+
+        const peakGain = i === 0 ? 0.48 : 0.35;
+        noteGain.gain.setValueAtTime(0.001, now + i * 0.05);
+        noteGain.gain.exponentialRampToValueAtTime(peakGain, now + i * 0.05 + 0.18);
+        noteGain.gain.exponentialRampToValueAtTime(0.001, now + 2.1);
+
+        osc.connect(filter);
+        filter.connect(noteGain);
+        noteGain.connect(masterGain);
+
+        osc.start(now + i * 0.05);
+        osc.stop(now + 2.2);
+      });
+    }
+
+    function stopSynthFallback() {
+      isUsingSynthFallback = false;
+      clearInterval(chordInterval);
+      clearInterval(synthProgressInterval);
+    }
+
+    function activateSynthFallback() {
+      stopSynthFallback();
+      isUsingSynthFallback = true;
+      initAudioContextAndVisualizer();
+      const track = MUSIC_TRACKS[currentTrackIndex];
+      chordStep = 0;
+      synthElapsedSec = 0;
+
+      const badge = document.getElementById('audio-source-badge');
+      if (badge) {
+        badge.innerHTML = `<i data-lucide="radio" class="w-3 h-3"></i><span>Built-In Lo-Fi Synth • Playing</span>`;
+        lucide.createIcons();
+      }
+
+      document.getElementById('audio-total-duration').textContent = '2:20';
+      synthProgressInterval = setInterval(() => {
+        if (!isMusicPlaying || !isUsingSynthFallback) return;
+        synthElapsedSec = (synthElapsedSec + 1) % 140;
+        const curStr = formatTime(synthElapsedSec);
+        const pct = (synthElapsedSec / 140) * 100;
+        document.getElementById('audio-current-time').textContent = curStr;
+        document.getElementById('float-mini-time').textContent = `${curStr} / 2:20 • Lo-Fi Synth`;
+        const seekBar = document.getElementById('music-seek-bar');
+        if (seekBar) seekBar.value = pct;
+        renderSoundCloudWaveform(pct);
+      }, 1000);
+
+      playAmbientChord(track.chords[0]);
+      chordInterval = setInterval(() => {
+        if (!isMusicPlaying || !isUsingSynthFallback) return;
+        chordStep = (chordStep + 1) % track.chords.length;
+        playAmbientChord(track.chords[chordStep]);
+      }, track.tempoMs);
+    }
+
+    async function toggleMusicPlay() {
+      initAudioContextAndVisualizer();
+
+      if (!isMusicPlaying) {
+        isMusicPlaying = true;
+        stopSynthFallback();
+        clearTimeout(streamTimeoutId);
+
+        const track = MUSIC_TRACKS[currentTrackIndex];
+        if (!audioEl.src || (audioEl.src !== track.url && !audioEl.src.endsWith(track.url))) {
+          audioEl.src = track.url;
+        }
+        audioEl.muted = false;
+        audioEl.volume = currentVolume;
+
+        const badge = document.getElementById('audio-source-badge');
+        if (badge) {
+          badge.innerHTML = `<i data-lucide="loader" class="w-3 h-3 animate-spin"></i><span>Connecting Audio...</span>`;
+        }
+
+        // If external stream takes longer than 3s or is blocked by iFrame sandbox, seamlessly engage Built-In Synth
+        streamTimeoutId = setTimeout(() => {
+          if (isMusicPlaying && audioEl.paused) {
+            activateSynthFallback();
+          }
+        }, 3000);
+
+        try {
+          await audioEl.play();
+          clearTimeout(streamTimeoutId);
+          showToast(`Playing: ${track.title} 🎧`);
+        } catch (err) {
+          clearTimeout(streamTimeoutId);
+          activateSynthFallback();
+          showToast(`Playing Built-In Lo-Fi: ${track.title} 🎧`);
+        }
+      } else {
+        isMusicPlaying = false;
+        clearTimeout(streamTimeoutId);
+        audioEl.pause();
+        stopSynthFallback();
+      }
+
+      updateMusicUI();
+    }
+
+    async function selectTrack(index) {
+      currentTrackIndex = index;
+      const track = MUSIC_TRACKS[index];
+
+      document.getElementById('track-title').textContent = track.title;
+      document.getElementById('track-subtitle').textContent = track.subtitle;
+      const scHeroTitle = document.getElementById('sc-hero-title');
+      if (scHeroTitle) scHeroTitle.textContent = track.title;
+      document.getElementById('track-mood-quote').textContent = track.mood;
+      document.getElementById('desk-mini-title').textContent = track.title;
+      document.getElementById('float-mini-title').textContent = track.title;
+      document.getElementById('music-seek-bar').value = 0;
+      renderSoundCloudWaveform(0);
+      document.getElementById('audio-current-time').textContent = '0:00';
+      document.getElementById('audio-total-duration').textContent = track.duration;
+
+      initAudioContextAndVisualizer();
+      stopSynthFallback();
+      clearTimeout(streamTimeoutId);
+      isMusicPlaying = true;
+
+      audioEl.src = track.url;
+      audioEl.muted = false;
+      audioEl.volume = currentVolume;
+
+      streamTimeoutId = setTimeout(() => {
+        if (isMusicPlaying && audioEl.paused) {
+          activateSynthFallback();
+        }
+      }, 3000);
+
+      try {
+        await audioEl.play();
+        clearTimeout(streamTimeoutId);
+      } catch (err) {
+        clearTimeout(streamTimeoutId);
+        activateSynthFallback();
+      }
+
+      updateMusicUI();
+    }
+
+    function nextTrack() {
+      selectTrack((currentTrackIndex + 1) % MUSIC_TRACKS.length);
+    }
+
+    function prevTrack() {
+      selectTrack((currentTrackIndex - 1 + MUSIC_TRACKS.length) % MUSIC_TRACKS.length);
+    }
+
+    function updateVolume(val) {
+      const numericVal = Number(val);
+      currentVolume = Math.max(0, Math.min(1, numericVal / 100));
+      if (currentVolume > 0) previousVolume = currentVolume;
+
+      if (audioEl) {
+        audioEl.muted = currentVolume === 0;
+        audioEl.volume = currentVolume;
+      }
+      if (masterGain && audioCtx) {
+        masterGain.gain.setTargetAtTime(currentVolume * 0.85, audioCtx.currentTime, 0.03);
+      }
+
+      const pctLabel = document.getElementById('volume-percent-label');
+      if (pctLabel) pctLabel.textContent = `${Math.round(currentVolume * 100)}%`;
+      const ccVolLabel = document.getElementById('cc-vol-val');
+      if (ccVolLabel) ccVolLabel.textContent = `${Math.round(currentVolume * 100)}%`;
+
+      const muteBtn = document.getElementById('mute-toggle-btn');
+      if (muteBtn) {
+        const iconName = currentVolume === 0 ? 'volume-x' : currentVolume < 0.5 ? 'volume-1' : 'volume-2';
+        muteBtn.innerHTML = `<i data-lucide="${iconName}" class="w-4 h-4"></i>`;
+        lucide.createIcons();
+      }
+    }
+
+    function toggleMute() {
+      const slider = document.getElementById('volume-slider');
+      if (currentVolume > 0) {
+        previousVolume = currentVolume;
+        if (slider) slider.value = 0;
+        updateVolume(0);
+      } else {
+        const restore = Math.round((previousVolume || 0.85) * 100);
+        if (slider) slider.value = restore;
+        updateVolume(restore);
+      }
+    }
+
+    function updateFloatingMiniPlayerVisibility() {
+      const floatBar = document.getElementById('floating-mini-player');
+      if (!floatBar) return;
+      if (isMusicPlaying && activeTab !== 'music') {
+        floatBar.classList.remove('hidden');
+      } else {
+        floatBar.classList.add('hidden');
+      }
+    }
+
+    function updateMusicUI() {
+      const vinyl = document.getElementById('music-vinyl-disc');
+      const miniVinyl = document.getElementById('desk-mini-vinyl');
+      const eq = document.getElementById('music-eq');
+      const liveBadge = document.getElementById('sidebar-live-badge');
+      const tabDot = document.getElementById('tab-music-dot');
+      const mobDot = document.getElementById('mobile-live-dot');
+      const miniStatus = document.getElementById('desk-mini-status');
+
+      const mainBtn = document.getElementById('main-play-btn');
+      const scHeroBtn = document.getElementById('sc-hero-play-icon');
+      const miniBtn = document.getElementById('desk-mini-icon');
+      const floatBtn = document.getElementById('float-mini-icon');
+      const diBars = document.getElementById('di-mini-bars');
+      const diMusicLabel = document.getElementById('di-music-btn-label');
+      const ccAudioLabel = document.getElementById('cc-audio-label');
+
+      if (isMusicPlaying) {
+        vinyl.classList.add('animate-spin-slow');
+        miniVinyl.classList.add('animate-spin-slow');
+        eq.classList.add('eq-active');
+        if (diBars) diBars.classList.add('eq-active');
+        if (diMusicLabel) diMusicLabel.textContent = 'Pause Audio';
+        if (ccAudioLabel) ccAudioLabel.textContent = 'Playing Now';
+        liveBadge.classList.remove('hidden');
+        tabDot.classList.remove('hidden');
+        if (mobDot) mobDot.classList.remove('hidden');
+        miniStatus.textContent = isUsingSynthFallback ? 'Playing ambient lo-fi...' : 'Streaming real MP3...';
+        mainBtn.innerHTML = `<i data-lucide="pause" class="w-5 h-5 fill-current"></i>`;
+        if (scHeroBtn) scHeroBtn.setAttribute('data-lucide', 'pause');
+        if (miniBtn) miniBtn.setAttribute('data-lucide', 'pause');
+        if (floatBtn) floatBtn.setAttribute('data-lucide', 'pause');
+      } else {
+        vinyl.classList.remove('animate-spin-slow');
+        miniVinyl.classList.remove('animate-spin-slow');
+        eq.classList.remove('eq-active');
+        if (diBars) diBars.classList.remove('eq-active');
+        if (diMusicLabel) diMusicLabel.textContent = 'Play Stream';
+        if (ccAudioLabel) ccAudioLabel.textContent = 'Paused';
+        liveBadge.classList.add('hidden');
+        tabDot.classList.add('hidden');
+        if (mobDot) mobDot.classList.add('hidden');
+        miniStatus.textContent = 'Paused • Click to resume';
+        mainBtn.innerHTML = `<i data-lucide="play" class="w-5 h-5 fill-current ml-0.5"></i>`;
+        if (scHeroBtn) scHeroBtn.setAttribute('data-lucide', 'play');
+        if (miniBtn) miniBtn.setAttribute('data-lucide', 'play');
+        if (floatBtn) floatBtn.setAttribute('data-lucide', 'play');
+      }
+
+      updateFloatingMiniPlayerVisibility();
+      renderPlaylist();
+      lucide.createIcons();
+    }
+
+    // ---------------------------------------------------------
+    // 11. DIRECT MESSAGE (DM) INTERACTIVE CHAT
+    // ---------------------------------------------------------
+    function openDMModal() {
+      document.getElementById('dm-modal').classList.remove('hidden');
+      const badge = document.getElementById('dm-unread-badge');
+      if (badge) badge.classList.add('hidden');
+      document.getElementById('dm-input').focus();
+    }
+
+    function closeDMModal() {
+      document.getElementById('dm-modal').classList.add('hidden');
+    }
+
+    function sendQuickDM(text) {
+      appendDMMessage(text, 'visitor');
+      triggerSimulatedReply(text);
+    }
+
+    function handleSendDM(e) {
+      e.preventDefault();
+      const input = document.getElementById('dm-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      appendDMMessage(text, 'visitor');
+      input.value = '';
+      triggerSimulatedReply(text);
+    }
+
+    function appendDMMessage(text, sender) {
+      const feed = document.getElementById('dm-messages');
+      const wrapper = document.createElement('div');
+
+      if (sender === 'visitor') {
+        wrapper.className = 'flex justify-end';
+        wrapper.innerHTML = `
+          <div class="max-w-[80%] px-3.5 py-2.5 rounded-2xl rounded-br-sm bg-sky-500 text-white leading-relaxed shadow-sm">
+            ${escapeHTML(text)}
+          </div>
+        `;
+      } else {
+        wrapper.className = 'flex items-end gap-2 max-w-[82%]';
+        wrapper.innerHTML = `
+          <div class="w-6 h-6 rounded-full bg-zinc-800 text-white text-[10px] font-bold flex items-center justify-center shrink-0">MW</div>
+          <div class="p-3 rounded-2xl rounded-bl-sm bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-100 leading-relaxed">
+            ${text}
+          </div>
+        `;
+      }
+
+      feed.appendChild(wrapper);
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function triggerSimulatedReply(userText) {
+      const lower = userText.toLowerCase();
+      let reply = "Thanks for reaching out! Always happy to connect from Islamabad. Feel free to explore my Bookshelf or Music Lounge tabs too 🙌";
+
+      if (lower.includes('book') || lower.includes('read')) {
+        reply = "Right now I'm 68% through 'Atomic Habits' by James Clear! Check out the Bookshelf tab for my favorite quotes 📚✨";
+      } else if (lower.includes('islamabad') || lower.includes('isb') || lower.includes('spot') || lower.includes('coffee')) {
+        reply = "F-7 Markaz cafes on a rainy evening or a sunrise walk on Trail 3 near Margalla Hills—nothing beats Islamabad! ☕🏔️";
+      } else if (lower.includes('collab') || lower.includes('project') || lower.includes('work')) {
+        reply = "Would love to collaborate on clean, interactive web projects! Drop your idea right here and let's build something cool 💻🚀";
+      } else if (lower.includes('music') || lower.includes('song')) {
+        reply = "I'm usually listening to warm rain lo-fi while coding or reading. Hit play in the Music Lounge tab! 🎧";
+      }
+
+      setTimeout(() => {
+        appendDMMessage(reply, 'wasiq');
+      }, 650);
+    }
+
+    function escapeHTML(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+  </script>
+</body>
+</html>
